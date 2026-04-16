@@ -1,0 +1,901 @@
+match_id,season,date,venue,team1,team2,toss_winner,toss_decision,team1_score,team2_score,winner,win_by_runs,win_by_wickets,player_of_match,umpire1
+M0001,2013,2013-03-22,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,174,156,Chennai Super Kings,18.0,0,Player_71,Umpire_5
+M0002,2010,2010-03-17,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,177,193,Delhi Capitals,0.0,3,Player_63,Umpire_16
+M0003,2021,2021-05-09,,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,160,154,Mumbai Indians,,0,,Umpire_17
+M0004,2021,2021-03-07,,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,,196,176,Mumbai Indians,,0,,Umpire_17
+M0005,2016,2016-04-20,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,155,171,Mumbai Indians,0.0,1,Player_75,Umpire_3
+M0006,2021,2021-04-03,"Wankhede Stadium, Mumbai",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,155,149,Delhi Capitals,6.0,0,Player_39,Umpire_10
+M0007,2015,2015-03-22,,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,,169,117,Delhi Capitals,,0,,Umpire_15
+M0008,2011,2011-04-09,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,130,147,Sunrisers Hyderabad,0.0,3,Player_72,Umpire_14
+M0009,2012,2012-05-09,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,144,166,Rajasthan Royals,0.0,8,Player_60,Umpire_3
+M0010,2018,2018-04-09,"Eden Gardens, Kolkata",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,146,128,Chennai Super Kings,18.0,0,Player_29,Umpire_16
+M0011,2022,2022-03-26,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,194,155,Kolkata Knight Riders,39.0,0,Player_4,Umpire_10
+M0012,2011,2011-05-23,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,166,128,Rajasthan Royals,38.0,0,Player_1,Umpire_5
+M0013,2016,2016-03-08,"PCA Stadium, Mohali",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,154,162,Chennai Super Kings,0.0,2,Player_20,Umpire_5
+M0014,2016,2016-03-17,"Brabourne Stadium, Mumbai",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,141,168,Rajasthan Royals,,5,,Umpire_10
+M0015,2011,2011-05-14,"Wankhede Stadium, Mumbai",Punjab Kings,Mumbai Indians,Punjab Kings,field,152,153,Mumbai Indians,0.0,6,Player_39,Umpire_8
+M0016,2019,2019-05-28,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,152,200,Kolkata Knight Riders,0.0,7,Player_61,Umpire_17
+M0017,2020,2020-04-04,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,164,136,Mumbai Indians,28.0,0,Player_16,Umpire_14
+M0018,2017,2017-05-09,,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,,181,133,Delhi Capitals,,0,,Umpire_10
+M0019,2020,2020-05-20,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,169,116,Royal Challengers Bangalore,53.0,0,Player_54,Umpire_19
+M0020,2022,2022-05-01,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,138,164,Chennai Super Kings,0.0,1,Player_23,Umpire_2
+M0021,2011,2011-04-08,"Wankhede Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,179,163,Rajasthan Royals,16.0,0,Player_63,Umpire_18
+M0022,2011,2011-03-25,"Brabourne Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,162,153,Mumbai Indians,9.0,0,Player_32,Umpire_3
+M0023,2018,2018-05-14,"PCA Stadium, Mohali",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,135,144,Chennai Super Kings,0.0,9,Player_4,Umpire_2
+M0024,2021,2021-05-21,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,155,183,Delhi Capitals,0.0,4,Player_16,Umpire_17
+M0025,2017,2017-03-11,"DY Patil Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,171,121,Rajasthan Royals,50.0,0,Player_36,Umpire_4
+M0026,2013,2013-05-21,"DY Patil Stadium, Mumbai",Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,171,151,Mumbai Indians,20.0,0,Player_64,Umpire_17
+M0027,2010,2010-03-09,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,151,173,Chennai Super Kings,0.0,4,Player_9,Umpire_14
+M0028,2012,2012-04-26,"DY Patil Stadium, Mumbai",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,185,180,Punjab Kings,5.0,0,Player_77,Umpire_14
+M0029,2011,2011-04-15,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,148,153,Chennai Super Kings,0.0,2,Player_47,Umpire_4
+M0030,2010,2010-03-08,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,171,181,Rajasthan Royals,0.0,9,Player_75,Umpire_15
+M0031,2017,2017-04-15,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,155,155,Chennai Super Kings,0.0,2,Player_62,Umpire_19
+M0032,2017,2017-05-27,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,142,133,Kolkata Knight Riders,9.0,0,Player_73,Umpire_9
+M0033,2012,2012-03-28,"Feroz Shah Kotla, Delhi",Mumbai Indians,Punjab Kings,Punjab Kings,field,181,189,Punjab Kings,0.0,6,Player_56,Umpire_12
+M0034,2016,2016-04-26,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,163,182,Mumbai Indians,0.0,9,Player_34,Umpire_9
+M0035,2021,2021-04-07,,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,172,145,Punjab Kings,,0,,Umpire_19
+M0036,2010,2010-05-16,"DY Patil Stadium, Mumbai",Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,172,193,Delhi Capitals,0.0,9,Player_16,Umpire_3
+M0037,2011,2011-03-22,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,164,194,Mumbai Indians,0.0,4,Player_48,Umpire_17
+M0038,2019,2019-03-20,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,112,178,Punjab Kings,0.0,8,Player_66,Umpire_1
+M0039,2019,2019-03-22,"Brabourne Stadium, Mumbai",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,166,153,Chennai Super Kings,13.0,0,Player_74,Umpire_4
+M0040,2016,2016-04-15,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,166,116,Rajasthan Royals,50.0,0,Player_3,Umpire_15
+M0041,2010,2010-05-04,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,160,167,Sunrisers Hyderabad,0.0,4,Player_34,Umpire_6
+M0042,2018,2018-04-03,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,194,148,Chennai Super Kings,46.0,0,Player_21,Umpire_6
+M0043,2012,2012-05-10,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,148,148,Kolkata Knight Riders,0.0,0,Player_75,Umpire_13
+M0044,2014,2014-03-09,"DY Patil Stadium, Mumbai",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,183,167,Mumbai Indians,16.0,0,Player_8,Umpire_2
+M0045,2012,2012-03-23,"DY Patil Stadium, Mumbai",Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,154,171,Mumbai Indians,0.0,5,Player_19,Umpire_3
+M0046,2018,2018-03-03,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,166,181,Chennai Super Kings,0.0,1,Player_41,Umpire_14
+M0047,2010,2010-03-21,"Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,150,152,Punjab Kings,0.0,4,Player_60,Umpire_10
+M0048,2018,2018-03-03,"PCA Stadium, Mohali",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,157,127,Delhi Capitals,30.0,0,Player_18,Umpire_11
+M0049,2015,2015-03-10,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,170,165,Royal Challengers Bangalore,5.0,0,Player_46,Umpire_19
+M0050,2015,2015-05-04,"Wankhede Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,165,154,Rajasthan Royals,11.0,0,Player_21,Umpire_15
+M0051,2016,2016-03-28,"DY Patil Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,136,150,Sunrisers Hyderabad,0.0,2,Player_7,Umpire_15
+M0052,2016,2016-04-26,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,158,142,Royal Challengers Bangalore,16.0,0,Player_35,Umpire_20
+M0053,2014,2014-03-13,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,161,168,Punjab Kings,0.0,3,Player_47,Umpire_9
+M0054,2013,2013-04-12,"PCA Stadium, Mohali",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,202,163,Mumbai Indians,39.0,0,Player_54,Umpire_11
+M0055,2013,2013-04-11,"Feroz Shah Kotla, Delhi",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,170,158,Delhi Capitals,12.0,0,Player_46,Umpire_6
+M0056,2022,2022-05-13,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,126,159,Sunrisers Hyderabad,0.0,8,Player_7,Umpire_7
+M0057,2014,2014-04-02,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,166,214,Mumbai Indians,0.0,8,Player_38,Umpire_6
+M0058,2015,2015-05-04,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,161,166,Delhi Capitals,0.0,3,Player_38,Umpire_3
+M0059,2014,2014-03-17,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,164,134,Sunrisers Hyderabad,30.0,0,Player_68,Umpire_20
+M0060,2011,2011-05-28,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,187,176,Kolkata Knight Riders,11.0,0,Player_10,Umpire_9
+M0061,2018,2018-04-13,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,180,139,Chennai Super Kings,41.0,0,Player_66,Umpire_4
+M0062,2013,2013-04-22,"Eden Gardens, Kolkata",Delhi Capitals,Punjab Kings,Punjab Kings,field,193,129,Delhi Capitals,64.0,0,Player_25,Umpire_14
+M0063,2014,2014-03-10,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,176,208,Delhi Capitals,0.0,3,Player_24,Umpire_18
+M0064,2022,2022-04-22,"Rajiv Gandhi Stadium, Hyderabad",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,145,147,Chennai Super Kings,0.0,1,Player_13,Umpire_1
+M0065,2022,2022-04-17,"PCA Stadium, Mohali",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,166,148,Kolkata Knight Riders,18.0,0,Player_77,Umpire_1
+M0066,2020,2020-03-05,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,133,161,Mumbai Indians,0.0,1,Player_22,Umpire_13
+M0067,2017,2017-05-19,"Feroz Shah Kotla, Delhi",Mumbai Indians,Punjab Kings,Mumbai Indians,field,143,170,Punjab Kings,0.0,6,Player_70,Umpire_4
+M0068,2017,2017-05-23,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,146,194,Rajasthan Royals,0.0,5,Player_42,Umpire_1
+M0069,2022,2022-05-17,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,149,152,Sunrisers Hyderabad,0.0,4,Player_41,Umpire_6
+M0070,2013,2013-04-22,"DY Patil Stadium, Mumbai",Punjab Kings,Mumbai Indians,Punjab Kings,field,181,132,Punjab Kings,49.0,0,Player_39,Umpire_16
+M0071,2019,2019-05-15,"PCA Stadium, Mohali",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,169,188,Sunrisers Hyderabad,0.0,7,Player_35,Umpire_15
+M0072,2017,2017-05-09,"PCA Stadium, Mohali",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,132,164,Rajasthan Royals,0.0,5,Player_47,Umpire_13
+M0073,2014,2014-04-08,"Feroz Shah Kotla, Delhi",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,170,177,Rajasthan Royals,0.0,6,Player_13,Umpire_20
+M0074,2018,2018-03-13,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,140,130,Delhi Capitals,10.0,0,,Umpire_16
+M0075,2011,2011-05-15,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,175,166,Royal Challengers Bangalore,9.0,0,Player_75,Umpire_10
+M0076,2016,2016-05-23,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,170,167,Sunrisers Hyderabad,3.0,0,Player_46,Umpire_20
+M0077,2016,2016-04-10,"Brabourne Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,151,165,Sunrisers Hyderabad,0.0,8,Player_19,Umpire_20
+M0078,2018,2018-04-14,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,170,144,Sunrisers Hyderabad,26.0,0,Player_2,Umpire_12
+M0079,2015,2015-04-05,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Mumbai Indians,Mumbai Indians,field,202,170,Punjab Kings,32.0,0,Player_18,Umpire_13
+M0080,2019,2019-04-05,"Brabourne Stadium, Mumbai",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,141,174,Kolkata Knight Riders,0.0,1,Player_67,Umpire_10
+M0081,2014,2014-04-11,"Wankhede Stadium, Mumbai",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,145,177,Chennai Super Kings,0.0,2,Player_37,Umpire_3
+M0082,2014,2014-03-16,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,188,141,Rajasthan Royals,47.0,0,Player_48,Umpire_5
+M0083,2010,2010-03-25,"DY Patil Stadium, Mumbai",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,184,169,Mumbai Indians,15.0,0,Player_63,Umpire_5
+M0084,2013,2013-05-05,"Wankhede Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,181,201,Sunrisers Hyderabad,0.0,1,Player_53,Umpire_1
+M0085,2020,2020-03-15,"PCA Stadium, Mohali",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,160,143,Kolkata Knight Riders,17.0,0,Player_44,Umpire_7
+M0086,2012,2012-03-10,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,147,142,Delhi Capitals,5.0,0,Player_21,Umpire_4
+M0087,2014,2014-05-07,"Wankhede Stadium, Mumbai",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,163,167,Delhi Capitals,0.0,9,Player_14,Umpire_1
+M0088,2011,2011-05-26,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,170,178,Delhi Capitals,0.0,3,Player_28,Umpire_7
+M0089,2022,2022-04-22,"Brabourne Stadium, Mumbai",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,165,191,Sunrisers Hyderabad,0.0,3,Player_20,Umpire_1
+M0090,2020,2020-04-27,"DY Patil Stadium, Mumbai",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,159,219,Mumbai Indians,0.0,1,Player_65,Umpire_7
+M0091,2015,2015-04-06,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Mumbai Indians,Mumbai Indians,field,177,141,Punjab Kings,36.0,0,Player_29,Umpire_16
+M0092,2022,2022-05-19,"DY Patil Stadium, Mumbai",Delhi Capitals,Punjab Kings,Punjab Kings,field,143,170,Punjab Kings,0.0,8,Player_25,Umpire_5
+M0093,2011,2011-03-25,"Feroz Shah Kotla, Delhi",Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,160,175,Royal Challengers Bangalore,0.0,9,Player_72,Umpire_8
+M0094,2020,2020-04-28,"Brabourne Stadium, Mumbai",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,174,158,Punjab Kings,16.0,0,Player_79,Umpire_14
+M0095,2013,2013-04-09,"PCA Stadium, Mohali",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,148,126,Rajasthan Royals,22.0,0,Player_68,Umpire_18
+M0096,2018,2018-05-14,"Wankhede Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,156,178,Punjab Kings,0.0,2,Player_69,Umpire_7
+M0097,2021,2021-04-15,"Feroz Shah Kotla, Delhi",Punjab Kings,Delhi Capitals,Delhi Capitals,field,169,132,Punjab Kings,37.0,0,Player_71,Umpire_3
+M0098,2013,2013-04-22,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Punjab Kings,Punjab Kings,field,168,168,Mumbai Indians,0.0,0,Player_15,Umpire_10
+M0099,2018,2018-05-18,"DY Patil Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,147,163,Kolkata Knight Riders,0.0,2,Player_54,Umpire_15
+M0100,2014,2014-03-24,"PCA Stadium, Mohali",Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,166,134,Rajasthan Royals,32.0,0,Player_59,Umpire_5
+M0101,2021,2021-05-16,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,172,172,Royal Challengers Bangalore,0.0,4,Player_10,Umpire_16
+M0102,2022,2022-03-10,"Brabourne Stadium, Mumbai",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,186,183,Delhi Capitals,3.0,0,Player_15,Umpire_14
+M0103,2014,2014-03-09,"Eden Gardens, Kolkata",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,137,139,Royal Challengers Bangalore,0.0,8,Player_17,Umpire_1
+M0104,2014,2014-04-04,"DY Patil Stadium, Mumbai",Mumbai Indians,Punjab Kings,Mumbai Indians,field,175,171,Mumbai Indians,4.0,0,Player_3,Umpire_4
+M0105,2017,2017-03-02,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,175,244,Delhi Capitals,0.0,6,Player_62,Umpire_6
+M0106,2011,2011-03-19,"PCA Stadium, Mohali",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,176,184,Sunrisers Hyderabad,0.0,7,Player_45,Umpire_5
+M0107,2022,2022-03-04,"Eden Gardens, Kolkata",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,184,174,Mumbai Indians,10.0,0,Player_40,Umpire_15
+M0108,2022,2022-04-15,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,158,25,Delhi Capitals,0.0,4,Player_47,Umpire_16
+M0109,2016,2016-03-20,"Brabourne Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,149,154,Royal Challengers Bangalore,0.0,6,Player_18,Umpire_16
+M0110,2020,2020-03-06,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,155,161,Sunrisers Hyderabad,0.0,4,Player_57,Umpire_1
+M0111,2011,2011-04-23,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,211,118,Kolkata Knight Riders,93.0,0,Player_77,Umpire_15
+M0112,2013,2013-05-28,"Wankhede Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,178,124,Punjab Kings,54.0,0,Player_67,Umpire_19
+M0113,2014,2014-05-08,"Feroz Shah Kotla, Delhi",Punjab Kings,Mumbai Indians,Punjab Kings,bat,155,183,Mumbai Indians,0.0,2,Player_44,Umpire_8
+M0114,2011,2011-04-20,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,166,136,Royal Challengers Bangalore,30.0,0,Player_23,Umpire_7
+M0115,2017,2017-04-17,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,150,174,Kolkata Knight Riders,0.0,6,Player_39,Umpire_10
+M0116,2019,2019-05-11,"MA Chidambaram Stadium, Chennai",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,150,164,Kolkata Knight Riders,0.0,4,Player_4,Umpire_19
+M0117,2013,2013-05-27,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Mumbai Indians,Delhi Capitals,field,165,145,Delhi Capitals,20.0,0,Player_16,Umpire_13
+M0118,2022,2022-05-15,"Wankhede Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,field,207,173,Delhi Capitals,34.0,0,Player_29,Umpire_2
+M0119,2016,2016-04-12,"Brabourne Stadium, Mumbai",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,124,164,Chennai Super Kings,0.0,2,Player_17,Umpire_11
+M0120,2020,2020-04-14,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,151,178,Royal Challengers Bangalore,0.0,4,Player_19,Umpire_1
+M0121,2022,2022-04-09,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,149,157,Royal Challengers Bangalore,0.0,7,Player_30,Umpire_4
+M0122,2018,2018-05-15,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,175,179,Mumbai Indians,0.0,4,Player_40,Umpire_14
+M0123,2018,2018-04-21,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,140,152,Mumbai Indians,0.0,7,Player_17,Umpire_14
+M0124,2013,2013-04-15,"Wankhede Stadium, Mumbai",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,155,145,Punjab Kings,10.0,0,Player_27,Umpire_16
+M0125,2020,2020-04-18,"Wankhede Stadium, Mumbai",Punjab Kings,Mumbai Indians,Punjab Kings,field,200,168,Punjab Kings,32.0,0,Player_17,Umpire_19
+M0126,2011,2011-03-15,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,139,180,Delhi Capitals,0.0,4,Player_11,Umpire_20
+M0127,2017,2017-04-14,"Eden Gardens, Kolkata",Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,207,182,Chennai Super Kings,25.0,0,Player_55,Umpire_18
+M0128,2017,2017-05-17,"Feroz Shah Kotla, Delhi",Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,134,149,Kolkata Knight Riders,0.0,2,Player_15,Umpire_10
+M0129,2014,2014-05-09,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,190,144,Royal Challengers Bangalore,46.0,0,Player_10,Umpire_2
+M0130,2019,2019-04-18,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,173,177,Royal Challengers Bangalore,0.0,8,Player_3,Umpire_16
+M0131,2018,2018-04-28,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,146,158,Royal Challengers Bangalore,0.0,8,Player_62,Umpire_13
+M0132,2019,2019-04-02,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,100,137,Rajasthan Royals,0.0,1,Player_56,Umpire_16
+M0133,2021,2021-05-26,"PCA Stadium, Mohali",Rajasthan Royals,Punjab Kings,Punjab Kings,bat,159,132,Rajasthan Royals,27.0,0,Player_6,Umpire_17
+M0134,2012,2012-04-04,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,197,128,Royal Challengers Bangalore,69.0,0,Player_26,Umpire_19
+M0135,2016,2016-04-11,"Eden Gardens, Kolkata",Punjab Kings,Mumbai Indians,Punjab Kings,bat,156,162,Mumbai Indians,0.0,7,Player_14,Umpire_20
+M0136,2015,2015-05-23,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,193,128,Sunrisers Hyderabad,65.0,0,Player_5,Umpire_16
+M0137,2010,2010-05-10,"DY Patil Stadium, Mumbai",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,188,160,Punjab Kings,28.0,0,Player_66,Umpire_8
+M0138,2016,2016-05-28,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,145,170,Rajasthan Royals,0.0,3,Player_76,Umpire_2
+M0139,2021,2021-03-11,"Eden Gardens, Kolkata",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,168,146,Chennai Super Kings,22.0,0,Player_8,Umpire_17
+M0140,2015,2015-05-14,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,166,151,Mumbai Indians,15.0,0,Player_61,Umpire_1
+M0141,2011,2011-03-16,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,167,174,Chennai Super Kings,0.0,4,Player_16,Umpire_14
+M0142,2020,2020-05-01,"PCA Stadium, Mohali",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,196,132,Royal Challengers Bangalore,64.0,0,Player_33,Umpire_19
+M0143,2012,2012-04-19,"DY Patil Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,207,117,Punjab Kings,90.0,0,Player_6,Umpire_11
+M0144,2021,2021-04-07,"Rajiv Gandhi Stadium, Hyderabad",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,161,172,Rajasthan Royals,0.0,8,Player_9,Umpire_18
+M0145,2011,2011-04-19,"PCA Stadium, Mohali",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,170,146,Sunrisers Hyderabad,24.0,0,Player_39,Umpire_3
+M0146,2010,2010-05-28,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,160,149,Delhi Capitals,11.0,0,Player_2,Umpire_9
+M0147,2014,2014-04-08,"PCA Stadium, Mohali",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,153,178,Delhi Capitals,0.0,3,Player_13,Umpire_14
+M0148,2020,2020-05-21,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,172,144,Kolkata Knight Riders,28.0,0,Player_16,Umpire_16
+M0149,2010,2010-03-10,"PCA Stadium, Mohali",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,182,166,Mumbai Indians,,0,,Umpire_4
+M0150,2012,2012-05-12,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,181,173,Rajasthan Royals,8.0,0,Player_27,Umpire_16
+M0151,2014,2014-04-24,"Eden Gardens, Kolkata",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,148,147,Delhi Capitals,1.0,0,Player_76,Umpire_20
+M0152,2017,2017-03-28,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,179,173,Rajasthan Royals,6.0,0,Player_26,Umpire_12
+M0153,2015,2015-03-09,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,164,162,Sunrisers Hyderabad,2.0,0,Player_24,Umpire_15
+M0154,2020,2020-05-12,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,190,146,Chennai Super Kings,44.0,0,Player_45,Umpire_14
+M0155,2017,2017-05-11,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,175,155,Chennai Super Kings,20.0,0,Player_4,Umpire_1
+M0156,2020,2020-04-21,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,160,184,Rajasthan Royals,0.0,7,Player_12,Umpire_6
+M0157,2010,2010-04-04,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,181,177,Sunrisers Hyderabad,4.0,0,Player_19,Umpire_10
+M0158,2012,2012-05-24,"DY Patil Stadium, Mumbai",Chennai Super Kings,Punjab Kings,Punjab Kings,field,191,160,Chennai Super Kings,31.0,0,Player_36,Umpire_7
+M0159,2016,2016-05-14,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,178,153,Sunrisers Hyderabad,25.0,0,Player_75,Umpire_16
+M0160,2013,2013-03-28,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,171,157,Delhi Capitals,14.0,0,Player_45,Umpire_12
+M0161,2018,2018-04-07,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,166,173,Mumbai Indians,0.0,6,Player_46,Umpire_15
+M0162,2011,2011-05-01,"PCA Stadium, Mohali",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,148,206,Sunrisers Hyderabad,0.0,3,Player_21,Umpire_8
+M0163,2013,2013-03-03,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,144,133,Mumbai Indians,11.0,0,Player_65,Umpire_17
+M0164,2013,2013-05-01,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,188,177,Kolkata Knight Riders,11.0,0,Player_79,Umpire_8
+M0165,2012,2012-03-22,"Eden Gardens, Kolkata",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,177,173,Delhi Capitals,4.0,0,Player_31,Umpire_19
+M0166,2015,2015-03-06,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,164,140,Mumbai Indians,24.0,0,Player_65,Umpire_11
+M0167,2021,2021-05-03,"Eden Gardens, Kolkata",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,166,39,Delhi Capitals,21.0,0,Player_73,Umpire_20
+M0168,2018,2018-03-20,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,184,156,Punjab Kings,28.0,0,Player_9,Umpire_15
+M0169,2014,2014-03-02,"DY Patil Stadium, Mumbai",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,148,152,Rajasthan Royals,0.0,8,Player_13,Umpire_5
+M0170,2016,2016-04-03,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,173,147,Punjab Kings,26.0,0,Player_75,Umpire_10
+M0171,2012,2012-05-21,"Brabourne Stadium, Mumbai",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,148,165,Royal Challengers Bangalore,0.0,4,Player_2,Umpire_13
+M0172,2018,2018-05-14,"Brabourne Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,169,148,Rajasthan Royals,21.0,0,Player_68,Umpire_14
+M0173,2020,2020-03-14,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,155,165,Sunrisers Hyderabad,0.0,6,Player_28,Umpire_12
+M0174,2016,2016-04-14,"PCA Stadium, Mohali",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,136,129,Rajasthan Royals,7.0,0,Player_25,Umpire_16
+M0175,2015,2015-04-03,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,150,155,Punjab Kings,0.0,5,Player_37,Umpire_6
+M0176,2011,2011-05-12,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,171,192,Sunrisers Hyderabad,0.0,4,Player_22,Umpire_20
+M0177,2019,2019-04-12,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,182,156,Royal Challengers Bangalore,26.0,0,Player_69,Umpire_7
+M0178,2014,2014-05-17,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,164,137,Sunrisers Hyderabad,27.0,0,Player_1,Umpire_10
+M0179,2013,2013-05-12,"PCA Stadium, Mohali",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,164,153,Kolkata Knight Riders,11.0,0,Player_13,Umpire_3
+M0180,2019,2019-05-25,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,171,141,Chennai Super Kings,30.0,0,Player_28,Umpire_16
+M0181,2010,2010-04-11,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,175,193,Delhi Capitals,0.0,6,,Umpire_5
+M0182,2012,2012-05-21,,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,162,168,Mumbai Indians,,3,,Umpire_6
+M0183,2013,2013-04-06,"DY Patil Stadium, Mumbai",Mumbai Indians,Punjab Kings,Punjab Kings,bat,178,151,Mumbai Indians,27.0,0,Player_47,Umpire_7
+M0184,2022,2022-03-06,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,169,160,Rajasthan Royals,9.0,0,Player_76,Umpire_6
+M0185,2014,2014-04-20,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,166,142,Mumbai Indians,24.0,0,Player_24,Umpire_20
+M0186,2013,2013-03-10,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,165,170,Kolkata Knight Riders,0.0,1,Player_57,Umpire_16
+M0187,2010,2010-05-02,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Delhi Capitals,Punjab Kings,bat,194,181,Punjab Kings,13.0,0,Player_14,Umpire_4
+M0188,2013,2013-04-11,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,208,143,Mumbai Indians,65.0,0,,Umpire_14
+M0189,2021,2021-04-18,"PCA Stadium, Mohali",Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,182,164,Chennai Super Kings,18.0,0,Player_46,Umpire_16
+M0190,2020,2020-05-02,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,208,142,Kolkata Knight Riders,66.0,0,Player_49,Umpire_10
+M0191,2011,2011-05-13,"PCA Stadium, Mohali",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,148,146,Sunrisers Hyderabad,2.0,0,Player_55,Umpire_8
+M0192,2016,2016-03-26,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,122,148,Royal Challengers Bangalore,0.0,1,Player_28,Umpire_7
+M0193,2011,2011-03-14,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,149,163,Sunrisers Hyderabad,0.0,5,Player_66,Umpire_18
+M0194,2016,2016-03-11,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,171,201,Delhi Capitals,0.0,3,Player_30,Umpire_2
+M0195,2020,2020-03-25,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,184,147,Royal Challengers Bangalore,37.0,0,Player_53,Umpire_1
+M0196,2013,2013-03-06,,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,,147,170,Royal Challengers Bangalore,,2,,Umpire_12
+M0197,2012,2012-05-25,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,138,200,Sunrisers Hyderabad,0.0,8,Player_41,Umpire_9
+M0198,2020,2020-05-11,"Brabourne Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,188,149,Punjab Kings,39.0,0,Player_16,Umpire_12
+M0199,2017,2017-04-19,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,130,189,Kolkata Knight Riders,0.0,8,Player_60,Umpire_6
+M0200,2011,2011-03-02,"DY Patil Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,162,187,Royal Challengers Bangalore,0.0,7,Player_15,Umpire_6
+M0201,2011,2011-05-13,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,133,146,Sunrisers Hyderabad,0.0,3,Player_67,Umpire_17
+M0202,2022,2022-05-21,"DY Patil Stadium, Mumbai",Punjab Kings,Delhi Capitals,Punjab Kings,bat,165,161,Punjab Kings,4.0,0,Player_18,Umpire_2
+M0203,2017,2017-04-04,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,155,173,Royal Challengers Bangalore,0.0,6,Player_64,Umpire_3
+M0204,2018,2018-05-15,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,143,156,Punjab Kings,0.0,4,Player_47,Umpire_11
+M0205,2019,2019-04-13,"DY Patil Stadium, Mumbai",Punjab Kings,Delhi Capitals,Punjab Kings,bat,167,171,Delhi Capitals,0.0,5,Player_37,Umpire_14
+M0206,2020,2020-05-11,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,179,135,Sunrisers Hyderabad,44.0,0,Player_72,Umpire_4
+M0207,2018,2018-05-28,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,134,188,Royal Challengers Bangalore,0.0,3,Player_6,Umpire_20
+M0208,2019,2019-04-21,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,171,143,Royal Challengers Bangalore,28.0,0,Player_11,Umpire_8
+M0209,2021,2021-04-21,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,196,162,Sunrisers Hyderabad,34.0,0,Player_42,Umpire_4
+M0210,2020,2020-04-17,"Eden Gardens, Kolkata",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,188,161,Rajasthan Royals,27.0,0,Player_64,Umpire_18
+M0211,2014,2014-04-25,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,206,198,Rajasthan Royals,8.0,0,Player_15,Umpire_8
+M0212,2012,2012-03-17,"Feroz Shah Kotla, Delhi",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,160,181,Chennai Super Kings,0.0,3,Player_50,Umpire_16
+M0213,2022,2022-03-06,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,177,190,Rajasthan Royals,0.0,9,Player_37,Umpire_9
+M0214,2022,2022-03-14,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,145,175,Sunrisers Hyderabad,0.0,4,Player_59,Umpire_11
+M0215,2017,2017-04-08,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Punjab Kings,Punjab Kings,field,186,121,Rajasthan Royals,65.0,0,Player_77,Umpire_12
+M0216,2013,2013-05-15,"PCA Stadium, Mohali",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,141,115,Kolkata Knight Riders,26.0,0,Player_40,Umpire_2
+M0217,2022,2022-04-06,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,159,175,Sunrisers Hyderabad,0.0,2,Player_57,Umpire_18
+M0218,2012,2012-04-28,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,195,161,Kolkata Knight Riders,34.0,0,Player_29,Umpire_9
+M0219,2021,2021-03-09,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,197,129,Rajasthan Royals,68.0,0,Player_71,Umpire_5
+M0220,2016,2016-03-27,"Eden Gardens, Kolkata",Punjab Kings,Delhi Capitals,Punjab Kings,field,130,158,Delhi Capitals,0.0,7,Player_53,Umpire_17
+M0221,2016,2016-04-08,"Wankhede Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,172,159,Punjab Kings,13.0,0,Player_38,Umpire_20
+M0222,2013,2013-03-27,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,123,158,Mumbai Indians,0.0,9,Player_55,Umpire_4
+M0223,2012,2012-04-23,"Eden Gardens, Kolkata",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,138,174,Sunrisers Hyderabad,0.0,8,Player_25,Umpire_2
+M0224,2017,2017-03-09,,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,,172,139,Royal Challengers Bangalore,,0,,Umpire_15
+M0225,2018,2018-04-08,"Eden Gardens, Kolkata",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,154,136,Kolkata Knight Riders,18.0,0,Player_61,Umpire_15
+M0226,2013,2013-05-15,"Wankhede Stadium, Mumbai",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,163,181,Mumbai Indians,0.0,4,Player_48,Umpire_4
+M0227,2019,2019-05-08,"PCA Stadium, Mohali",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,145,171,Mumbai Indians,0.0,8,Player_23,Umpire_4
+M0228,2010,2010-04-06,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,154,142,Royal Challengers Bangalore,12.0,0,Player_2,Umpire_20
+M0229,2011,2011-04-02,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,162,137,Chennai Super Kings,25.0,0,Player_63,Umpire_20
+M0230,2021,2021-03-12,"Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,153,133,Sunrisers Hyderabad,20.0,0,Player_14,Umpire_4
+M0231,2022,2022-04-18,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,204,160,Kolkata Knight Riders,44.0,0,Player_51,Umpire_18
+M0232,2022,2022-04-21,"Eden Gardens, Kolkata",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,151,164,Sunrisers Hyderabad,0.0,8,Player_57,Umpire_2
+M0233,2011,2011-03-02,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,162,155,Royal Challengers Bangalore,7.0,0,Player_67,Umpire_17
+M0234,2014,2014-05-16,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,177,176,Kolkata Knight Riders,1.0,0,Player_11,Umpire_4
+M0235,2014,2014-03-28,"Feroz Shah Kotla, Delhi",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,154,147,Delhi Capitals,7.0,0,Player_16,Umpire_6
+M0236,2022,2022-04-24,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,159,109,Rajasthan Royals,50.0,0,Player_19,Umpire_4
+M0237,2012,2012-04-26,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,134,190,Kolkata Knight Riders,0.0,5,Player_51,Umpire_7
+M0238,2021,2021-05-27,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,197,154,Delhi Capitals,43.0,0,Player_52,Umpire_12
+M0239,2015,2015-05-10,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,176,166,Royal Challengers Bangalore,10.0,0,Player_76,Umpire_6
+M0240,2021,2021-04-12,"Brabourne Stadium, Mumbai",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,226,184,Delhi Capitals,42.0,0,Player_14,Umpire_10
+M0241,2019,2019-03-03,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,162,138,Punjab Kings,24.0,0,Player_22,Umpire_15
+M0242,2022,2022-03-28,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,132,164,Royal Challengers Bangalore,0.0,1,Player_9,Umpire_17
+M0243,2011,2011-04-12,"Eden Gardens, Kolkata",Punjab Kings,Mumbai Indians,Punjab Kings,field,149,128,Punjab Kings,21.0,0,Player_47,Umpire_16
+M0244,2019,2019-04-12,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,152,136,Sunrisers Hyderabad,16.0,0,Player_26,Umpire_4
+M0245,2019,2019-04-11,"MA Chidambaram Stadium, Chennai",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,198,179,Punjab Kings,19.0,0,Player_44,Umpire_5
+M0246,2010,2010-04-18,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,164,192,Chennai Super Kings,0.0,7,Player_26,Umpire_12
+M0247,2021,2021-05-10,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,166,141,Chennai Super Kings,25.0,0,Player_77,Umpire_11
+M0248,2012,2012-05-15,"MA Chidambaram Stadium, Chennai",Punjab Kings,Chennai Super Kings,Punjab Kings,field,195,171,Punjab Kings,24.0,0,Player_52,Umpire_5
+M0249,2020,2020-05-18,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,144,155,Sunrisers Hyderabad,0.0,4,Player_16,Umpire_4
+M0250,2021,2021-05-08,"Eden Gardens, Kolkata",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,147,129,Delhi Capitals,18.0,0,Player_30,Umpire_7
+M0251,2013,2013-05-19,"Eden Gardens, Kolkata",Chennai Super Kings,Punjab Kings,Punjab Kings,bat,183,202,Punjab Kings,0.0,4,Player_55,Umpire_15
+M0252,2012,2012-04-23,"DY Patil Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,137,172,Kolkata Knight Riders,0.0,6,Player_64,Umpire_14
+M0253,2022,2022-03-05,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Delhi Capitals,Delhi Capitals,field,151,149,Punjab Kings,2.0,0,Player_36,Umpire_1
+M0254,2017,2017-04-05,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Punjab Kings,Punjab Kings,field,153,140,Rajasthan Royals,13.0,0,Player_75,Umpire_8
+M0255,2016,2016-05-05,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,165,141,Royal Challengers Bangalore,24.0,0,Player_76,Umpire_16
+M0256,2015,2015-05-10,"Eden Gardens, Kolkata",Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,170,158,Delhi Capitals,12.0,0,Player_35,Umpire_11
+M0257,2020,2020-04-20,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,160,140,Chennai Super Kings,20.0,0,Player_52,Umpire_10
+M0258,2019,2019-05-24,"Eden Gardens, Kolkata",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,153,176,Delhi Capitals,0.0,7,Player_46,Umpire_17
+M0259,2010,2010-05-25,"Brabourne Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,175,138,Rajasthan Royals,37.0,0,Player_61,Umpire_6
+M0260,2022,2022-03-16,"Feroz Shah Kotla, Delhi",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,166,176,Rajasthan Royals,0.0,4,Player_78,Umpire_3
+M0261,2017,2017-05-13,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,131,171,Rajasthan Royals,0.0,3,Player_52,Umpire_9
+M0262,2021,2021-04-16,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,151,172,Kolkata Knight Riders,0.0,1,Player_63,Umpire_12
+M0263,2019,2019-05-11,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,149,120,Punjab Kings,29.0,0,Player_66,Umpire_14
+M0264,2022,2022-03-11,"Eden Gardens, Kolkata",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,132,161,Kolkata Knight Riders,0.0,7,Player_36,Umpire_12
+M0265,2014,2014-03-02,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,170,140,Kolkata Knight Riders,30.0,0,Player_19,Umpire_8
+M0266,2016,2016-03-27,"Brabourne Stadium, Mumbai",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,177,123,Delhi Capitals,54.0,0,Player_59,Umpire_5
+M0267,2013,2013-05-15,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,163,133,Rajasthan Royals,30.0,0,Player_14,Umpire_17
+M0268,2010,2010-05-15,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,151,161,Royal Challengers Bangalore,0.0,1,Player_16,Umpire_14
+M0269,2015,2015-04-20,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,147,151,Chennai Super Kings,0.0,1,Player_33,Umpire_8
+M0270,2010,2010-04-24,"DY Patil Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,185,147,Punjab Kings,38.0,0,Player_63,Umpire_5
+M0271,2015,2015-05-18,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,181,135,Rajasthan Royals,46.0,0,Player_64,Umpire_14
+M0272,2014,2014-04-25,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,175,191,Royal Challengers Bangalore,0.0,8,Player_30,Umpire_14
+M0273,2020,2020-03-13,"Brabourne Stadium, Mumbai",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,115,142,Sunrisers Hyderabad,0.0,9,Player_18,Umpire_14
+M0274,2018,2018-03-20,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,176,155,Rajasthan Royals,21.0,0,Player_4,Umpire_15
+M0275,2010,2010-04-26,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,172,146,Sunrisers Hyderabad,26.0,0,Player_13,Umpire_17
+M0276,2012,2012-05-11,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Punjab Kings,bat,166,156,Punjab Kings,10.0,0,Player_7,Umpire_12
+M0277,2021,2021-05-27,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,188,165,Royal Challengers Bangalore,23.0,0,Player_9,Umpire_1
+M0278,2014,2014-04-11,"Brabourne Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,171,150,Punjab Kings,21.0,0,Player_64,Umpire_15
+M0279,2014,2014-04-21,"Brabourne Stadium, Mumbai",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,155,150,Chennai Super Kings,5.0,0,Player_4,Umpire_5
+M0280,2019,2019-05-24,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,172,150,Kolkata Knight Riders,22.0,0,Player_23,Umpire_1
+M0281,2010,2010-04-11,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,170,205,Chennai Super Kings,0.0,1,Player_49,Umpire_17
+M0282,2021,2021-05-16,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,182,152,Sunrisers Hyderabad,30.0,0,Player_78,Umpire_3
+M0283,2018,2018-05-16,"Eden Gardens, Kolkata",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,189,151,Mumbai Indians,38.0,0,Player_42,Umpire_3
+M0284,2017,2017-05-25,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,124,137,Royal Challengers Bangalore,0.0,7,Player_20,Umpire_11
+M0285,2013,2013-04-08,"PCA Stadium, Mohali",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,127,152,Punjab Kings,0.0,9,Player_39,Umpire_11
+M0286,2021,2021-04-11,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,165,196,Sunrisers Hyderabad,0.0,7,Player_80,Umpire_13
+M0287,2022,2022-05-22,"DY Patil Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,171,155,Punjab Kings,16.0,0,Player_80,Umpire_6
+M0288,2022,2022-04-23,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,181,111,Sunrisers Hyderabad,70.0,0,Player_13,Umpire_14
+M0289,2020,2020-03-07,"PCA Stadium, Mohali",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,169,176,Royal Challengers Bangalore,0.0,8,Player_10,Umpire_2
+M0290,2012,2012-05-08,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Punjab Kings,Delhi Capitals,field,135,185,Punjab Kings,0.0,2,Player_67,Umpire_13
+M0291,2013,2013-04-11,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,171,150,Kolkata Knight Riders,21.0,0,Player_64,Umpire_2
+M0292,2010,2010-04-16,"Eden Gardens, Kolkata",Punjab Kings,Mumbai Indians,Punjab Kings,bat,177,209,Mumbai Indians,0.0,8,Player_60,Umpire_5
+M0293,2015,2015-03-21,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,168,165,Kolkata Knight Riders,3.0,0,Player_26,Umpire_19
+M0294,2012,2012-03-02,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,155,141,Kolkata Knight Riders,14.0,0,Player_38,Umpire_2
+M0295,2012,2012-03-10,"PCA Stadium, Mohali",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,181,141,Sunrisers Hyderabad,40.0,0,Player_64,Umpire_17
+M0296,2017,2017-03-28,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,166,149,Chennai Super Kings,17.0,0,Player_63,Umpire_10
+M0297,2022,2022-05-15,"Feroz Shah Kotla, Delhi",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,174,167,Punjab Kings,7.0,0,Player_65,Umpire_14
+M0298,2010,2010-05-22,"Eden Gardens, Kolkata",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,185,148,Delhi Capitals,37.0,0,Player_34,Umpire_13
+M0299,2020,2020-05-11,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,159,138,Kolkata Knight Riders,21.0,0,Player_70,Umpire_18
+M0300,2012,2012-03-01,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,156,168,Kolkata Knight Riders,0.0,8,Player_44,Umpire_10
+M0301,2017,2017-04-19,"Feroz Shah Kotla, Delhi",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,180,139,Delhi Capitals,41.0,0,Player_70,Umpire_11
+M0302,2021,2021-03-15,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,182,189,Royal Challengers Bangalore,0.0,4,Player_70,Umpire_12
+M0303,2020,2020-05-10,"Rajiv Gandhi Stadium, Hyderabad",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,173,201,Chennai Super Kings,0.0,2,Player_3,Umpire_1
+M0304,2013,2013-04-24,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,149,132,Rajasthan Royals,17.0,0,Player_5,Umpire_9
+M0305,2017,2017-05-25,"DY Patil Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,129,192,Kolkata Knight Riders,0.0,9,Player_56,Umpire_17
+M0306,2018,2018-05-04,"PCA Stadium, Mohali",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,178,158,Chennai Super Kings,20.0,0,Player_16,Umpire_20
+M0307,2018,2018-03-06,"DY Patil Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,170,22,Mumbai Indians,35.0,0,Player_50,Umpire_5
+M0308,2017,2017-05-19,"DY Patil Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,213,162,Rajasthan Royals,51.0,0,Player_58,Umpire_13
+M0309,2017,2017-05-14,"DY Patil Stadium, Mumbai",Punjab Kings,Mumbai Indians,Punjab Kings,field,167,175,Mumbai Indians,0.0,1,Player_41,Umpire_15
+M0310,2018,2018-04-24,,Punjab Kings,Delhi Capitals,Delhi Capitals,field,174,164,Punjab Kings,,0,,Umpire_7
+M0311,2010,2010-03-14,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,149,170,Kolkata Knight Riders,0.0,7,Player_57,Umpire_18
+M0312,2018,2018-03-16,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,202,189,Rajasthan Royals,13.0,0,Player_59,Umpire_20
+M0313,2012,2012-05-21,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,196,148,Mumbai Indians,48.0,0,Player_5,Umpire_20
+M0314,2017,2017-05-22,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,145,157,Royal Challengers Bangalore,0.0,4,Player_5,Umpire_15
+M0315,2011,2011-04-17,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,166,184,Rajasthan Royals,0.0,3,Player_23,Umpire_12
+M0316,2010,2010-04-22,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,131,193,Rajasthan Royals,0.0,6,Player_72,Umpire_13
+M0317,2013,2013-03-09,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,161,150,Sunrisers Hyderabad,11.0,0,Player_39,Umpire_7
+M0318,2010,2010-03-08,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,144,123,Kolkata Knight Riders,21.0,0,Player_22,Umpire_10
+M0319,2019,2019-05-23,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,181,161,Kolkata Knight Riders,20.0,0,Player_63,Umpire_3
+M0320,2016,2016-03-25,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,139,131,Mumbai Indians,8.0,0,Player_56,Umpire_2
+M0321,2014,2014-05-19,"DY Patil Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,158,196,Chennai Super Kings,0.0,5,Player_18,Umpire_18
+M0322,2022,2022-03-22,"Brabourne Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,159,126,Rajasthan Royals,33.0,0,Player_40,Umpire_11
+M0323,2014,2014-05-24,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,160,154,Kolkata Knight Riders,6.0,0,Player_50,Umpire_13
+M0324,2018,2018-04-21,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,111,158,Rajasthan Royals,0.0,4,Player_63,Umpire_5
+M0325,2015,2015-04-13,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,160,175,Punjab Kings,0.0,2,Player_15,Umpire_17
+M0326,2017,2017-04-28,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,201,184,Royal Challengers Bangalore,17.0,0,Player_73,Umpire_18
+M0327,2010,2010-05-17,"PCA Stadium, Mohali",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,159,135,Royal Challengers Bangalore,24.0,0,Player_63,Umpire_10
+M0328,2014,2014-03-15,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,216,161,Royal Challengers Bangalore,55.0,0,Player_71,Umpire_7
+M0329,2021,2021-04-22,"DY Patil Stadium, Mumbai",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,165,159,Rajasthan Royals,6.0,0,Player_70,Umpire_3
+M0330,2013,2013-04-10,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,168,156,Mumbai Indians,12.0,0,Player_74,Umpire_17
+M0331,2021,2021-04-08,"Feroz Shah Kotla, Delhi",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,153,147,Mumbai Indians,6.0,0,Player_61,Umpire_18
+M0332,2018,2018-04-15,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,164,148,Kolkata Knight Riders,16.0,0,Player_61,Umpire_10
+M0333,2015,2015-05-16,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,150,162,Royal Challengers Bangalore,0.0,1,Player_72,Umpire_17
+M0334,2015,2015-03-24,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,159,193,Chennai Super Kings,0.0,8,Player_21,Umpire_11
+M0335,2018,2018-03-11,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,111,184,Mumbai Indians,0.0,5,Player_65,Umpire_6
+M0336,2013,2013-05-11,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,189,114,Kolkata Knight Riders,75.0,0,Player_8,Umpire_1
+M0337,2021,2021-05-26,"PCA Stadium, Mohali",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,158,38,Delhi Capitals,7.0,0,Player_51,Umpire_1
+M0338,2021,2021-05-21,"Eden Gardens, Kolkata",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,136,142,Chennai Super Kings,0.0,3,Player_34,Umpire_18
+M0339,2011,2011-04-05,"Wankhede Stadium, Mumbai",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,142,198,Delhi Capitals,0.0,8,Player_64,Umpire_19
+M0340,2010,2010-04-02,,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,308,187,Mumbai Indians,,1,,Umpire_9
+M0341,2010,2010-04-01,"PCA Stadium, Mohali",Punjab Kings,Rajasthan Royals,Punjab Kings,field,179,135,Punjab Kings,44.0,0,Player_49,Umpire_8
+M0342,2018,2018-05-22,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,154,170,Delhi Capitals,0.0,8,Player_79,Umpire_10
+M0343,2011,2011-03-07,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,140,175,Punjab Kings,0.0,8,Player_46,Umpire_14
+M0344,2014,2014-04-15,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,339,151,Delhi Capitals,9.0,0,Player_37,Umpire_17
+M0345,2014,2014-05-25,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,179,169,Kolkata Knight Riders,10.0,0,Player_42,Umpire_4
+M0346,2016,2016-03-21,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Punjab Kings,Punjab Kings,field,157,185,Punjab Kings,0.0,3,Player_8,Umpire_2
+M0347,2011,2011-05-26,"Eden Gardens, Kolkata",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,143,173,Rajasthan Royals,0.0,7,Player_4,Umpire_12
+M0348,2018,2018-05-19,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,176,153,Rajasthan Royals,23.0,0,Player_76,Umpire_9
+M0349,2011,2011-05-22,"Wankhede Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,171,132,Punjab Kings,39.0,0,Player_6,Umpire_17
+M0350,2010,2010-05-27,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,183,155,Mumbai Indians,28.0,0,Player_17,Umpire_12
+M0351,2012,2012-04-22,"Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,154,183,Mumbai Indians,0.0,3,Player_47,Umpire_4
+M0352,2022,2022-04-02,"Eden Gardens, Kolkata",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,150,129,Rajasthan Royals,21.0,0,Player_45,Umpire_2
+M0353,2011,2011-05-20,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,133,173,Kolkata Knight Riders,0.0,6,Player_75,Umpire_4
+M0354,2010,2010-04-16,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,139,198,Punjab Kings,0.0,8,Player_4,Umpire_15
+M0355,2016,2016-05-22,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,123,197,Royal Challengers Bangalore,0.0,1,Player_44,Umpire_10
+M0356,2014,2014-03-09,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,169,157,Sunrisers Hyderabad,12.0,0,Player_49,Umpire_19
+M0357,2021,2021-03-03,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,154,168,Kolkata Knight Riders,0.0,2,Player_13,Umpire_1
+M0358,2015,2015-03-06,"PCA Stadium, Mohali",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,164,184,Royal Challengers Bangalore,0.0,7,Player_55,Umpire_15
+M0359,2018,2018-03-12,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,167,163,Sunrisers Hyderabad,4.0,0,Player_45,Umpire_11
+M0360,2022,2022-03-10,"Brabourne Stadium, Mumbai",Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,157,158,Delhi Capitals,0.0,6,Player_46,Umpire_8
+M0361,2021,2021-03-22,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,171,122,Sunrisers Hyderabad,49.0,0,Player_53,Umpire_19
+M0362,2014,2014-03-03,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,138,176,Chennai Super Kings,0.0,9,Player_45,Umpire_19
+M0363,2016,2016-03-12,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,168,155,Royal Challengers Bangalore,13.0,0,Player_8,Umpire_18
+M0364,2019,2019-03-10,,Delhi Capitals,Chennai Super Kings,Delhi Capitals,,165,167,Chennai Super Kings,,1,,Umpire_20
+M0365,2019,2019-04-15,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,154,142,Mumbai Indians,12.0,0,Player_32,Umpire_8
+M0366,2012,2012-05-07,"Brabourne Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,168,138,Rajasthan Royals,30.0,0,Player_31,Umpire_12
+M0367,2016,2016-05-21,"Eden Gardens, Kolkata",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,173,122,Punjab Kings,51.0,0,Player_40,Umpire_10
+M0368,2015,2015-04-12,"Feroz Shah Kotla, Delhi",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,185,170,Punjab Kings,15.0,0,Player_76,Umpire_10
+M0369,2019,2019-05-01,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,170,181,Delhi Capitals,0.0,5,Player_11,Umpire_19
+M0370,2017,2017-03-27,"Feroz Shah Kotla, Delhi",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,198,182,Punjab Kings,16.0,0,Player_9,Umpire_5
+M0371,2012,2012-05-05,"PCA Stadium, Mohali",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,128,131,Rajasthan Royals,0.0,7,Player_40,Umpire_13
+M0372,2011,2011-04-19,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,152,160,Punjab Kings,0.0,5,Player_15,Umpire_17
+M0373,2021,2021-04-23,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,175,144,Sunrisers Hyderabad,31.0,0,Player_44,Umpire_8
+M0374,2020,2020-05-02,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,168,143,Chennai Super Kings,25.0,0,Player_22,Umpire_4
+M0375,2022,2022-03-09,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,152,129,Sunrisers Hyderabad,23.0,0,Player_3,Umpire_11
+M0376,2018,2018-04-15,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,146,130,Kolkata Knight Riders,16.0,0,Player_69,Umpire_17
+M0377,2017,2017-03-04,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,145,183,Punjab Kings,0.0,9,Player_42,Umpire_19
+M0378,2015,2015-05-16,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,146,217,Punjab Kings,0.0,4,Player_5,Umpire_7
+M0379,2017,2017-04-02,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,174,164,Rajasthan Royals,10.0,0,Player_59,Umpire_12
+M0380,2020,2020-03-24,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,147,175,Mumbai Indians,0.0,2,Player_55,Umpire_15
+M0381,2018,2018-04-15,"Eden Gardens, Kolkata",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,153,162,Delhi Capitals,0.0,6,Player_73,Umpire_4
+M0382,2020,2020-05-14,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,216,157,Kolkata Knight Riders,59.0,0,Player_66,Umpire_5
+M0383,2013,2013-04-01,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,187,144,Sunrisers Hyderabad,,0,,Umpire_14
+M0384,2022,2022-05-06,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,164,198,Chennai Super Kings,0.0,1,Player_35,Umpire_14
+M0385,2017,2017-04-17,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,152,199,Royal Challengers Bangalore,0.0,9,Player_3,Umpire_3
+M0386,2019,2019-04-12,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,179,147,Rajasthan Royals,32.0,0,Player_61,Umpire_3
+M0387,2020,2020-05-03,"Eden Gardens, Kolkata",Punjab Kings,Delhi Capitals,Delhi Capitals,field,177,181,Delhi Capitals,0.0,6,Player_76,Umpire_2
+M0388,2013,2013-04-23,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,177,125,Royal Challengers Bangalore,52.0,0,Player_3,Umpire_14
+M0389,2016,2016-04-06,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,150,154,Delhi Capitals,0.0,1,Player_41,Umpire_5
+M0390,2021,2021-04-10,"DY Patil Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Punjab Kings,field,163,173,Rajasthan Royals,0.0,2,Player_49,Umpire_16
+M0391,2017,2017-03-16,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,168,130,Royal Challengers Bangalore,38.0,0,Player_74,Umpire_7
+M0392,2018,2018-04-14,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,172,173,Chennai Super Kings,0.0,7,Player_50,Umpire_15
+M0393,2011,2011-03-10,"Eden Gardens, Kolkata",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,176,183,Kolkata Knight Riders,0.0,6,Player_42,Umpire_3
+M0394,2018,2018-04-19,"Feroz Shah Kotla, Delhi",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,181,170,Mumbai Indians,11.0,0,Player_74,Umpire_12
+M0395,2011,2011-05-27,"DY Patil Stadium, Mumbai",Punjab Kings,Delhi Capitals,Punjab Kings,bat,163,123,Punjab Kings,40.0,0,Player_13,Umpire_17
+M0396,2022,2022-04-04,"Wankhede Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,173,164,Rajasthan Royals,9.0,0,Player_63,Umpire_13
+M0397,2017,2017-03-15,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,170,131,Kolkata Knight Riders,39.0,0,Player_13,Umpire_19
+M0398,2013,2013-05-21,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,143,183,Sunrisers Hyderabad,0.0,8,Player_27,Umpire_18
+M0399,2012,2012-03-19,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,164,174,Chennai Super Kings,0.0,1,Player_44,Umpire_17
+M0400,2019,2019-05-10,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,165,160,Rajasthan Royals,5.0,0,Player_64,Umpire_13
+M0401,2018,2018-04-02,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,183,148,Delhi Capitals,35.0,0,Player_65,Umpire_9
+M0402,2021,2021-05-11,"Eden Gardens, Kolkata",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,166,149,Delhi Capitals,17.0,0,Player_44,Umpire_19
+M0403,2017,2017-04-21,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,156,153,Kolkata Knight Riders,3.0,0,Player_22,Umpire_16
+M0404,2011,2011-05-09,"PCA Stadium, Mohali",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,169,149,Sunrisers Hyderabad,20.0,0,Player_79,Umpire_14
+M0405,2015,2015-05-03,"PCA Stadium, Mohali",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,190,140,Rajasthan Royals,50.0,0,Player_39,Umpire_15
+M0406,2011,2011-04-27,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,161,150,Punjab Kings,11.0,0,Player_47,Umpire_16
+M0407,2015,2015-05-05,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,193,164,Kolkata Knight Riders,29.0,0,Player_56,Umpire_14
+M0408,2020,2020-05-26,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,185,127,Punjab Kings,58.0,0,Player_26,Umpire_6
+M0409,2012,2012-04-07,,Punjab Kings,Mumbai Indians,Mumbai Indians,,170,179,Mumbai Indians,,6,,Umpire_5
+M0410,2012,2012-04-09,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,166,183,Rajasthan Royals,0.0,6,Player_10,Umpire_17
+M0411,2010,2010-05-23,"Eden Gardens, Kolkata",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,154,191,Royal Challengers Bangalore,0.0,3,Player_69,Umpire_5
+M0412,2021,2021-04-03,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,210,152,Kolkata Knight Riders,58.0,0,Player_28,Umpire_16
+M0413,2018,2018-05-11,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,156,191,Delhi Capitals,0.0,9,Player_37,Umpire_15
+M0414,2021,2021-03-13,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,196,148,Chennai Super Kings,48.0,0,Player_34,Umpire_5
+M0415,2011,2011-04-05,,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,,156,153,Chennai Super Kings,,0,,Umpire_17
+M0416,2020,2020-05-01,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,138,139,Punjab Kings,0.0,2,Player_39,Umpire_17
+M0417,2021,2021-03-14,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,144,143,Royal Challengers Bangalore,1.0,0,Player_74,Umpire_4
+M0418,2011,2011-03-19,"Feroz Shah Kotla, Delhi",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,164,165,Sunrisers Hyderabad,0.0,9,Player_52,Umpire_7
+M0419,2015,2015-05-03,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,196,138,Sunrisers Hyderabad,58.0,0,Player_29,Umpire_15
+M0420,2019,2019-05-01,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,184,155,Kolkata Knight Riders,29.0,0,Player_80,Umpire_16
+M0421,2019,2019-04-21,"DY Patil Stadium, Mumbai",Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,164,174,Chennai Super Kings,0.0,4,Player_12,Umpire_2
+M0422,2017,2017-04-21,"Feroz Shah Kotla, Delhi",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,142,168,Sunrisers Hyderabad,0.0,3,Player_75,Umpire_6
+M0423,2015,2015-05-14,"Wankhede Stadium, Mumbai",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,168,170,Delhi Capitals,0.0,6,Player_13,Umpire_18
+M0424,2022,2022-03-01,"Eden Gardens, Kolkata",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,170,214,Delhi Capitals,0.0,4,Player_76,Umpire_12
+M0425,2013,2013-04-17,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,152,148,Chennai Super Kings,4.0,0,Player_44,Umpire_4
+M0426,2022,2022-04-03,"DY Patil Stadium, Mumbai",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,152,147,Delhi Capitals,5.0,0,Player_35,Umpire_20
+M0427,2014,2014-03-26,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,152,186,Punjab Kings,0.0,9,Player_9,Umpire_14
+M0428,2016,2016-04-24,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,193,147,Royal Challengers Bangalore,46.0,0,Player_73,Umpire_4
+M0429,2011,2011-05-20,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,148,30,Mumbai Indians,,2,,Umpire_4
+M0430,2011,2011-05-01,"Eden Gardens, Kolkata",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,153,173,Royal Challengers Bangalore,0.0,8,Player_61,Umpire_12
+M0431,2018,2018-03-24,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,169,126,Royal Challengers Bangalore,43.0,0,Player_55,Umpire_19
+M0432,2022,2022-04-09,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,195,199,Rajasthan Royals,0.0,4,Player_27,Umpire_10
+M0433,2020,2020-05-12,"Brabourne Stadium, Mumbai",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,152,151,Chennai Super Kings,1.0,0,Player_45,Umpire_2
+M0434,2012,2012-03-19,,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,,170,167,Mumbai Indians,,0,,Umpire_17
+M0435,2010,2010-03-08,"DY Patil Stadium, Mumbai",Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,178,204,Punjab Kings,0.0,4,Player_39,Umpire_5
+M0436,2016,2016-03-18,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,161,142,Mumbai Indians,19.0,0,Player_65,Umpire_4
+M0437,2013,2013-04-09,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,137,143,Chennai Super Kings,0.0,6,Player_39,Umpire_12
+M0438,2011,2011-05-02,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,164,199,Delhi Capitals,0.0,6,Player_56,Umpire_10
+M0439,2014,2014-05-15,"PCA Stadium, Mohali",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,154,164,Mumbai Indians,0.0,5,Player_70,Umpire_12
+M0440,2014,2014-03-15,"Feroz Shah Kotla, Delhi",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,164,186,Royal Challengers Bangalore,0.0,9,Player_41,Umpire_10
+M0441,2022,2022-05-25,"PCA Stadium, Mohali",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,215,148,Rajasthan Royals,67.0,0,Player_26,Umpire_10
+M0442,2016,2016-04-21,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,155,182,Chennai Super Kings,0.0,7,Player_54,Umpire_16
+M0443,2022,2022-05-10,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,178,200,Royal Challengers Bangalore,0.0,5,Player_52,Umpire_1
+M0444,2013,2013-03-05,"DY Patil Stadium, Mumbai",Chennai Super Kings,Punjab Kings,Punjab Kings,field,176,152,Chennai Super Kings,24.0,0,Player_33,Umpire_5
+M0445,2013,2013-04-15,"Wankhede Stadium, Mumbai",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,176,184,Mumbai Indians,0.0,1,Player_80,Umpire_5
+M0446,2018,2018-04-03,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,181,171,Chennai Super Kings,10.0,0,Player_66,Umpire_19
+M0447,2013,2013-04-26,,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,186,185,Mumbai Indians,,0,,Umpire_14
+M0448,2015,2015-03-07,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,192,174,Sunrisers Hyderabad,18.0,0,Player_71,Umpire_2
+M0449,2011,2011-04-15,,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,,161,163,Sunrisers Hyderabad,,2,,Umpire_10
+M0450,2018,2018-03-15,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,189,142,Rajasthan Royals,47.0,0,Player_3,Umpire_10
+M0451,2011,2011-05-10,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,172,151,Delhi Capitals,21.0,0,Player_67,Umpire_7
+M0452,2012,2012-04-13,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,165,188,Chennai Super Kings,0.0,6,Player_24,Umpire_6
+M0453,2014,2014-04-28,,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,168,161,Mumbai Indians,,0,,Umpire_16
+M0454,2013,2013-03-04,"DY Patil Stadium, Mumbai",Punjab Kings,Delhi Capitals,Punjab Kings,field,137,176,Delhi Capitals,0.0,6,Player_64,Umpire_1
+M0455,2012,2012-04-22,"Feroz Shah Kotla, Delhi",Mumbai Indians,Punjab Kings,Mumbai Indians,field,177,207,Punjab Kings,0.0,8,Player_28,Umpire_4
+M0456,2014,2014-03-07,"Brabourne Stadium, Mumbai",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,158,164,Delhi Capitals,0.0,8,Player_60,Umpire_18
+M0457,2011,2011-04-02,"Eden Gardens, Kolkata",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,169,194,Sunrisers Hyderabad,0.0,9,Player_35,Umpire_12
+M0458,2021,2021-04-22,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,163,166,Delhi Capitals,0.0,9,Player_69,Umpire_3
+M0459,2013,2013-04-05,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,177,164,Sunrisers Hyderabad,13.0,0,Player_79,Umpire_2
+M0460,2019,2019-04-14,"Brabourne Stadium, Mumbai",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,156,164,Delhi Capitals,0.0,2,Player_56,Umpire_14
+M0461,2014,2014-03-21,"MA Chidambaram Stadium, Chennai",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,186,137,Punjab Kings,49.0,0,Player_73,Umpire_16
+M0462,2022,2022-05-12,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,167,144,Kolkata Knight Riders,23.0,0,Player_8,Umpire_19
+M0463,2015,2015-03-01,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,188,126,Punjab Kings,62.0,0,Player_67,Umpire_10
+M0464,2010,2010-04-17,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,153,168,Delhi Capitals,0.0,8,Player_26,Umpire_19
+M0465,2013,2013-05-08,"Brabourne Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,196,158,Rajasthan Royals,38.0,0,Player_47,Umpire_15
+M0466,2022,2022-04-12,"Wankhede Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,field,153,40,Punjab Kings,0.0,9,Player_60,Umpire_11
+M0467,2019,2019-05-12,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,136,111,Royal Challengers Bangalore,25.0,0,Player_19,Umpire_13
+M0468,2019,2019-03-27,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,173,148,Mumbai Indians,25.0,0,,Umpire_16
+M0469,2012,2012-03-08,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,144,175,Delhi Capitals,0.0,9,Player_20,Umpire_20
+M0470,2017,2017-05-07,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,169,147,Kolkata Knight Riders,22.0,0,Player_39,Umpire_5
+M0471,2022,2022-03-19,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,139,179,Punjab Kings,0.0,5,Player_56,Umpire_5
+M0472,2018,2018-04-23,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,178,157,Royal Challengers Bangalore,21.0,0,Player_53,Umpire_17
+M0473,2015,2015-03-24,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,201,136,Sunrisers Hyderabad,65.0,0,Player_41,Umpire_15
+M0474,2020,2020-05-23,"PCA Stadium, Mohali",Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,134,144,Punjab Kings,0.0,8,Player_9,Umpire_15
+M0475,2012,2012-05-10,"Brabourne Stadium, Mumbai",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,164,165,Chennai Super Kings,0.0,6,Player_27,Umpire_15
+M0476,2021,2021-05-02,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,160,167,Chennai Super Kings,0.0,2,Player_53,Umpire_5
+M0477,2022,2022-03-16,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,139,191,Delhi Capitals,0.0,4,Player_35,Umpire_11
+M0478,2013,2013-03-21,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,163,184,Punjab Kings,0.0,8,Player_37,Umpire_3
+M0479,2017,2017-03-23,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,171,170,Chennai Super Kings,1.0,0,Player_21,Umpire_20
+M0480,2022,2022-03-13,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,176,169,Chennai Super Kings,7.0,0,Player_33,Umpire_20
+M0481,2012,2012-04-12,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,177,189,Rajasthan Royals,0.0,2,Player_77,Umpire_14
+M0482,2022,2022-03-26,"PCA Stadium, Mohali",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,168,175,Mumbai Indians,0.0,2,Player_31,Umpire_13
+M0483,2015,2015-03-11,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,163,191,Royal Challengers Bangalore,0.0,7,Player_52,Umpire_8
+M0484,2021,2021-03-11,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,151,199,Kolkata Knight Riders,0.0,3,Player_31,Umpire_13
+M0485,2016,2016-04-06,"Wankhede Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Punjab Kings,field,164,128,Punjab Kings,36.0,0,Player_15,Umpire_11
+M0486,2013,2013-05-24,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Punjab Kings,Mumbai Indians,bat,167,145,Mumbai Indians,22.0,0,Player_20,Umpire_18
+M0487,2014,2014-04-19,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,181,145,Delhi Capitals,36.0,0,Player_25,Umpire_2
+M0488,2015,2015-04-27,"Wankhede Stadium, Mumbai",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,156,118,Punjab Kings,38.0,0,Player_4,Umpire_15
+M0489,2010,2010-04-03,"MA Chidambaram Stadium, Chennai",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,155,106,Punjab Kings,49.0,0,Player_32,Umpire_9
+M0490,2014,2014-05-09,"MA Chidambaram Stadium, Chennai",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,133,176,Sunrisers Hyderabad,0.0,5,Player_40,Umpire_3
+M0491,2016,2016-04-12,"DY Patil Stadium, Mumbai",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,180,169,Chennai Super Kings,11.0,0,Player_60,Umpire_6
+M0492,2014,2014-03-27,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,145,158,Kolkata Knight Riders,0.0,2,Player_63,Umpire_1
+M0493,2012,2012-04-26,"Wankhede Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,164,134,Delhi Capitals,30.0,0,Player_72,Umpire_19
+M0494,2013,2013-05-14,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,195,179,Sunrisers Hyderabad,16.0,0,Player_56,Umpire_10
+M0495,2017,2017-05-02,"Feroz Shah Kotla, Delhi",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,160,160,Delhi Capitals,0.0,2,Player_55,Umpire_18
+M0496,2012,2012-03-05,"PCA Stadium, Mohali",Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,169,115,Royal Challengers Bangalore,54.0,0,Player_5,Umpire_4
+M0497,2020,2020-05-05,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,160,144,Mumbai Indians,16.0,0,Player_26,Umpire_18
+M0498,2011,2011-05-11,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,144,153,Royal Challengers Bangalore,0.0,3,Player_21,Umpire_3
+M0499,2010,2010-03-05,"PCA Stadium, Mohali",Delhi Capitals,Punjab Kings,Punjab Kings,bat,200,174,Delhi Capitals,26.0,0,Player_35,Umpire_7
+M0500,2022,2022-05-12,"Brabourne Stadium, Mumbai",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,153,172,Mumbai Indians,0.0,5,Player_18,Umpire_20
+M0501,2020,2020-04-02,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,192,180,Sunrisers Hyderabad,12.0,0,Player_4,Umpire_18
+M0502,2012,2012-04-23,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,166,145,Royal Challengers Bangalore,21.0,0,Player_34,Umpire_19
+M0503,2014,2014-04-10,"PCA Stadium, Mohali",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,178,168,Kolkata Knight Riders,10.0,0,Player_36,Umpire_2
+M0504,2021,2021-03-05,"PCA Stadium, Mohali",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,182,173,Delhi Capitals,9.0,0,Player_71,Umpire_19
+M0505,2022,2022-04-20,"PCA Stadium, Mohali",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,185,148,Delhi Capitals,37.0,0,Player_23,Umpire_17
+M0506,2013,2013-05-28,"PCA Stadium, Mohali",Chennai Super Kings,Punjab Kings,Punjab Kings,field,191,164,Chennai Super Kings,27.0,0,Player_6,Umpire_7
+M0507,2018,2018-05-17,"Wankhede Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,206,144,Rajasthan Royals,62.0,0,Player_63,Umpire_16
+M0508,2019,2019-03-27,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,199,164,Sunrisers Hyderabad,35.0,0,Player_3,Umpire_17
+M0509,2017,2017-05-07,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,151,149,Mumbai Indians,2.0,0,Player_8,Umpire_1
+M0510,2018,2018-03-22,"PCA Stadium, Mohali",Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,158,169,Royal Challengers Bangalore,0.0,2,Player_11,Umpire_4
+M0511,2017,2017-04-19,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,175,147,Mumbai Indians,28.0,0,Player_41,Umpire_18
+M0512,2014,2014-04-02,"Eden Gardens, Kolkata",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,164,207,Royal Challengers Bangalore,0.0,3,Player_78,Umpire_6
+M0513,2022,2022-05-08,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,199,169,Royal Challengers Bangalore,30.0,0,Player_39,Umpire_1
+M0514,2018,2018-05-01,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,165,162,Kolkata Knight Riders,3.0,0,Player_9,Umpire_9
+M0515,2019,2019-05-26,"Eden Gardens, Kolkata",Punjab Kings,Chennai Super Kings,Punjab Kings,bat,177,137,Punjab Kings,40.0,0,Player_53,Umpire_7
+M0516,2016,2016-04-09,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,159,123,Delhi Capitals,36.0,0,Player_47,Umpire_8
+M0517,2020,2020-03-17,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,172,174,Punjab Kings,0.0,8,Player_12,Umpire_19
+M0518,2019,2019-03-16,"Brabourne Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,155,194,Delhi Capitals,0.0,3,Player_51,Umpire_15
+M0519,2020,2020-04-21,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,140,127,Chennai Super Kings,13.0,0,Player_18,Umpire_3
+M0520,2018,2018-05-13,"Eden Gardens, Kolkata",Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,169,183,Chennai Super Kings,0.0,4,Player_31,Umpire_18
+M0521,2021,2021-04-09,"Eden Gardens, Kolkata",Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,198,149,Rajasthan Royals,49.0,0,Player_15,Umpire_20
+M0522,2021,2021-05-27,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,186,159,Sunrisers Hyderabad,27.0,0,Player_74,Umpire_11
+M0523,2020,2020-05-12,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,161,179,Royal Challengers Bangalore,0.0,9,Player_65,Umpire_13
+M0524,2020,2020-04-05,"Eden Gardens, Kolkata",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,178,125,Delhi Capitals,53.0,0,Player_16,Umpire_19
+M0525,2022,2022-04-21,"DY Patil Stadium, Mumbai",Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,194,190,Delhi Capitals,4.0,0,Player_67,Umpire_2
+M0526,2013,2013-04-12,,Chennai Super Kings,Punjab Kings,Punjab Kings,,152,168,Punjab Kings,,1,,Umpire_16
+M0527,2017,2017-05-19,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Punjab Kings,Delhi Capitals,field,174,165,Delhi Capitals,9.0,0,Player_68,Umpire_1
+M0528,2018,2018-04-17,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,153,145,Chennai Super Kings,8.0,0,Player_33,Umpire_11
+M0529,2012,2012-04-14,"Wankhede Stadium, Mumbai",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,164,185,Kolkata Knight Riders,0.0,5,Player_64,Umpire_14
+M0530,2021,2021-04-11,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Chennai Super Kings,Punjab Kings,field,175,151,Punjab Kings,24.0,0,Player_12,Umpire_6
+M0531,2010,2010-03-19,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,180,97,Royal Challengers Bangalore,83.0,0,Player_31,Umpire_14
+M0532,2012,2012-04-14,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,187,121,Royal Challengers Bangalore,66.0,0,Player_77,Umpire_1
+M0533,2010,2010-03-11,"Wankhede Stadium, Mumbai",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,157,135,Punjab Kings,22.0,0,Player_16,Umpire_17
+M0534,2020,2020-04-10,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,139,185,Mumbai Indians,0.0,7,Player_41,Umpire_11
+M0535,2018,2018-03-10,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,155,167,Mumbai Indians,0.0,9,Player_43,Umpire_13
+M0536,2019,2019-05-05,"DY Patil Stadium, Mumbai",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,164,170,Kolkata Knight Riders,0.0,3,Player_75,Umpire_9
+M0537,2022,2022-04-01,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,166,131,Rajasthan Royals,35.0,0,Player_50,Umpire_3
+M0538,2013,2013-03-04,"Eden Gardens, Kolkata",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,184,149,Kolkata Knight Riders,35.0,0,Player_31,Umpire_4
+M0539,2016,2016-05-02,"Wankhede Stadium, Mumbai",Rajasthan Royals,Punjab Kings,Punjab Kings,field,133,150,Punjab Kings,0.0,8,Player_55,Umpire_4
+M0540,2020,2020-03-14,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,195,178,Mumbai Indians,17.0,0,Player_28,Umpire_18
+M0541,2018,2018-03-07,"MA Chidambaram Stadium, Chennai",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,158,152,Punjab Kings,6.0,0,Player_19,Umpire_6
+M0542,2020,2020-04-20,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,158,205,Royal Challengers Bangalore,0.0,6,Player_14,Umpire_10
+M0543,2018,2018-03-16,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,172,169,Royal Challengers Bangalore,3.0,0,Player_23,Umpire_5
+M0544,2022,2022-03-12,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,185,165,Kolkata Knight Riders,20.0,0,Player_28,Umpire_6
+M0545,2010,2010-05-16,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,159,155,Sunrisers Hyderabad,4.0,0,Player_36,Umpire_9
+M0546,2010,2010-05-22,"Wankhede Stadium, Mumbai",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,163,159,Rajasthan Royals,4.0,0,Player_57,Umpire_3
+M0547,2022,2022-03-09,"MA Chidambaram Stadium, Chennai",Punjab Kings,Chennai Super Kings,Punjab Kings,field,179,161,Punjab Kings,18.0,0,Player_53,Umpire_5
+M0548,2014,2014-03-28,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,179,158,Kolkata Knight Riders,21.0,0,Player_33,Umpire_10
+M0549,2015,2015-03-04,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,166,116,Mumbai Indians,50.0,0,Player_76,Umpire_14
+M0550,2020,2020-04-20,"Eden Gardens, Kolkata",Mumbai Indians,Punjab Kings,Mumbai Indians,bat,183,167,Mumbai Indians,16.0,0,Player_8,Umpire_6
+M0551,2015,2015-04-13,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,184,96,Delhi Capitals,88.0,0,Player_63,Umpire_2
+M0552,2021,2021-05-26,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,206,156,Punjab Kings,50.0,0,Player_69,Umpire_20
+M0553,2021,2021-03-04,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,187,137,Royal Challengers Bangalore,50.0,0,Player_48,Umpire_11
+M0554,2022,2022-04-25,"PCA Stadium, Mohali",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,177,136,Sunrisers Hyderabad,41.0,0,Player_15,Umpire_6
+M0555,2020,2020-04-04,"Wankhede Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,152,202,Delhi Capitals,0.0,7,Player_41,Umpire_1
+M0556,2011,2011-03-23,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,161,164,Kolkata Knight Riders,0.0,8,Player_70,Umpire_2
+M0557,2018,2018-05-08,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,182,170,Kolkata Knight Riders,12.0,0,Player_55,Umpire_10
+M0558,2012,2012-03-17,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,168,168,Royal Challengers Bangalore,0.0,1,Player_61,Umpire_13
+M0559,2012,2012-04-08,"PCA Stadium, Mohali",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,213,158,Punjab Kings,55.0,0,Player_32,Umpire_4
+M0560,2018,2018-04-13,"Wankhede Stadium, Mumbai",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,169,183,Royal Challengers Bangalore,0.0,5,Player_36,Umpire_11
+M0561,2017,2017-04-15,"PCA Stadium, Mohali",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,187,186,Kolkata Knight Riders,1.0,0,Player_19,Umpire_5
+M0562,2021,2021-04-02,"PCA Stadium, Mohali",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,177,134,Rajasthan Royals,43.0,0,Player_47,Umpire_14
+M0563,2022,2022-05-07,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,197,134,Mumbai Indians,63.0,0,Player_61,Umpire_11
+M0564,2010,2010-04-18,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,171,143,Punjab Kings,28.0,0,Player_48,Umpire_9
+M0565,2021,2021-05-08,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,163,167,Rajasthan Royals,0.0,4,Player_40,Umpire_13
+M0566,2020,2020-04-23,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,171,169,Mumbai Indians,2.0,0,Player_3,Umpire_4
+M0567,2017,2017-05-24,"Eden Gardens, Kolkata",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,197,169,Chennai Super Kings,28.0,0,Player_78,Umpire_2
+M0568,2019,2019-04-07,"Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,160,181,Mumbai Indians,0.0,2,Player_5,Umpire_7
+M0569,2021,2021-04-02,"Feroz Shah Kotla, Delhi",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,188,132,Punjab Kings,56.0,0,Player_7,Umpire_8
+M0570,2017,2017-03-17,"PCA Stadium, Mohali",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,176,175,Chennai Super Kings,1.0,0,Player_31,Umpire_20
+M0571,2019,2019-03-23,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Delhi Capitals,Delhi Capitals,field,159,190,Delhi Capitals,0.0,1,Player_33,Umpire_19
+M0572,2011,2011-05-11,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,161,162,Rajasthan Royals,0.0,4,Player_71,Umpire_8
+M0573,2021,2021-04-10,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,161,160,Sunrisers Hyderabad,1.0,0,Player_50,Umpire_16
+M0574,2012,2012-05-17,"Eden Gardens, Kolkata",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,143,128,Punjab Kings,15.0,0,Player_40,Umpire_17
+M0575,2015,2015-05-23,"DY Patil Stadium, Mumbai",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,196,141,Delhi Capitals,55.0,0,Player_47,Umpire_17
+M0576,2020,2020-05-06,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,145,112,Delhi Capitals,33.0,0,Player_16,Umpire_13
+M0577,2022,2022-05-19,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Punjab Kings,Punjab Kings,field,152,130,Rajasthan Royals,22.0,0,Player_69,Umpire_4
+M0578,2014,2014-05-04,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,197,182,Sunrisers Hyderabad,15.0,0,Player_31,Umpire_9
+M0579,2010,2010-03-10,"Eden Gardens, Kolkata",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,151,209,Kolkata Knight Riders,0.0,9,Player_57,Umpire_2
+M0580,2021,2021-05-02,"Wankhede Stadium, Mumbai",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,309,152,Delhi Capitals,32.0,0,Player_50,Umpire_11
+M0581,2011,2011-05-13,"PCA Stadium, Mohali",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,115,210,Sunrisers Hyderabad,0.0,6,Player_2,Umpire_15
+M0582,2021,2021-04-14,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,137,123,Kolkata Knight Riders,14.0,0,Player_51,Umpire_18
+M0583,2010,2010-04-27,"Wankhede Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,185,213,Delhi Capitals,0.0,7,Player_33,Umpire_14
+M0584,2022,2022-03-10,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,192,172,Kolkata Knight Riders,20.0,0,Player_39,Umpire_3
+M0585,2012,2012-03-13,"MA Chidambaram Stadium, Chennai",Punjab Kings,Chennai Super Kings,Punjab Kings,field,176,178,Chennai Super Kings,0.0,6,Player_12,Umpire_16
+M0586,2018,2018-05-28,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,180,166,Mumbai Indians,14.0,0,Player_31,Umpire_1
+M0587,2017,2017-04-20,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,167,158,Delhi Capitals,9.0,0,Player_39,Umpire_14
+M0588,2020,2020-05-18,"Brabourne Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,149,153,Sunrisers Hyderabad,0.0,6,Player_27,Umpire_8
+M0589,2018,2018-05-03,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,131,157,Mumbai Indians,0.0,8,Player_21,Umpire_1
+M0590,2018,2018-03-07,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,145,135,Royal Challengers Bangalore,10.0,0,Player_57,Umpire_9
+M0591,2014,2014-05-17,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,168,190,Royal Challengers Bangalore,0.0,9,Player_41,Umpire_18
+M0592,2011,2011-05-20,"Wankhede Stadium, Mumbai",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,183,125,Punjab Kings,58.0,0,Player_53,Umpire_19
+M0593,2016,2016-05-24,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,308,180,Mumbai Indians,0.0,9,Player_5,Umpire_4
+M0594,2022,2022-05-15,"DY Patil Stadium, Mumbai",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,145,155,Mumbai Indians,0.0,8,Player_36,Umpire_8
+M0595,2020,2020-03-04,,Punjab Kings,Mumbai Indians,Punjab Kings,,176,138,Punjab Kings,,0,,Umpire_18
+M0596,2018,2018-03-22,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,167,130,Royal Challengers Bangalore,37.0,0,Player_63,Umpire_5
+M0597,2011,2011-05-24,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,152,167,Sunrisers Hyderabad,0.0,8,Player_61,Umpire_10
+M0598,2021,2021-05-11,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,133,169,Rajasthan Royals,0.0,5,Player_53,Umpire_19
+M0599,2010,2010-05-03,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Punjab Kings,Mumbai Indians,field,164,172,Punjab Kings,0.0,3,Player_43,Umpire_14
+M0600,2016,2016-04-11,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,169,190,Royal Challengers Bangalore,0.0,5,Player_55,Umpire_15
+M0601,2018,2018-05-03,,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,,167,150,Mumbai Indians,,0,,Umpire_3
+M0602,2015,2015-05-10,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,167,171,Rajasthan Royals,0.0,3,Player_21,Umpire_17
+M0603,2016,2016-03-16,"PCA Stadium, Mohali",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,165,160,Chennai Super Kings,5.0,0,Player_34,Umpire_7
+M0604,2012,2012-05-10,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,150,145,Royal Challengers Bangalore,5.0,0,Player_65,Umpire_5
+M0605,2010,2010-03-19,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,136,198,Punjab Kings,0.0,5,Player_9,Umpire_12
+M0606,2011,2011-05-24,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,140,144,Delhi Capitals,0.0,4,Player_46,Umpire_18
+M0607,2020,2020-03-20,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,150,179,Chennai Super Kings,0.0,8,Player_54,Umpire_6
+M0608,2012,2012-05-15,"MA Chidambaram Stadium, Chennai",Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,159,187,Chennai Super Kings,0.0,6,Player_78,Umpire_8
+M0609,2014,2014-05-16,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,151,166,Royal Challengers Bangalore,,5,,Umpire_18
+M0610,2020,2020-05-03,"Eden Gardens, Kolkata",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,148,207,Royal Challengers Bangalore,0.0,1,Player_42,Umpire_14
+M0611,2017,2017-04-23,"PCA Stadium, Mohali",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,141,166,Royal Challengers Bangalore,0.0,3,Player_59,Umpire_18
+M0612,2015,2015-03-01,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,177,169,Royal Challengers Bangalore,8.0,0,Player_4,Umpire_15
+M0613,2021,2021-04-05,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,161,157,Rajasthan Royals,4.0,0,Player_7,Umpire_2
+M0614,2017,2017-04-18,"PCA Stadium, Mohali",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,165,156,Rajasthan Royals,9.0,0,Player_24,Umpire_1
+M0615,2011,2011-03-18,"Brabourne Stadium, Mumbai",Chennai Super Kings,Punjab Kings,Punjab Kings,field,285,208,Punjab Kings,0.0,6,Player_57,Umpire_15
+M0616,2021,2021-05-21,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,153,129,Kolkata Knight Riders,24.0,0,Player_18,Umpire_20
+M0617,2019,2019-03-02,"Brabourne Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,163,216,Sunrisers Hyderabad,0.0,5,Player_1,Umpire_10
+M0618,2017,2017-03-25,"DY Patil Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,148,196,Punjab Kings,0.0,8,Player_52,Umpire_6
+M0619,2018,2018-05-01,"PCA Stadium, Mohali",Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,198,147,Delhi Capitals,51.0,0,Player_26,Umpire_1
+M0620,2020,2020-03-15,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,176,195,Sunrisers Hyderabad,0.0,3,Player_40,Umpire_2
+M0621,2019,2019-04-12,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,157,155,Royal Challengers Bangalore,2.0,0,Player_41,Umpire_16
+M0622,2013,2013-03-02,"PCA Stadium, Mohali",Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,153,137,Mumbai Indians,16.0,0,Player_74,Umpire_9
+M0623,2016,2016-03-02,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,152,133,Kolkata Knight Riders,19.0,0,Player_11,Umpire_20
+M0624,2020,2020-04-19,,Rajasthan Royals,Mumbai Indians,Mumbai Indians,,165,143,Rajasthan Royals,,0,,Umpire_9
+M0625,2015,2015-04-08,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,169,125,Royal Challengers Bangalore,44.0,0,Player_21,Umpire_13
+M0626,2017,2017-03-17,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,171,178,Royal Challengers Bangalore,0.0,3,Player_32,Umpire_12
+M0627,2013,2013-04-07,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,125,168,Kolkata Knight Riders,0.0,9,Player_67,Umpire_7
+M0628,2015,2015-04-26,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,189,133,Royal Challengers Bangalore,56.0,0,Player_17,Umpire_19
+M0629,2017,2017-05-06,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Punjab Kings,Punjab Kings,field,198,169,Rajasthan Royals,29.0,0,Player_77,Umpire_17
+M0630,2010,2010-03-05,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,150,158,Mumbai Indians,0.0,5,Player_53,Umpire_10
+M0631,2010,2010-03-17,"Eden Gardens, Kolkata",Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,307,161,Mumbai Indians,15.0,0,Player_41,Umpire_2
+M0632,2020,2020-05-22,,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,175,139,Sunrisers Hyderabad,,0,,Umpire_6
+M0633,2017,2017-03-08,"Feroz Shah Kotla, Delhi",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,168,128,Delhi Capitals,40.0,0,Player_62,Umpire_18
+M0634,2022,2022-05-09,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,162,140,Sunrisers Hyderabad,22.0,0,Player_18,Umpire_19
+M0635,2017,2017-04-05,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,150,187,Rajasthan Royals,0.0,3,Player_34,Umpire_3
+M0636,2018,2018-05-04,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,186,173,Chennai Super Kings,13.0,0,Player_23,Umpire_10
+M0637,2019,2019-05-17,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,143,153,Kolkata Knight Riders,0.0,3,Player_76,Umpire_3
+M0638,2020,2020-05-27,"PCA Stadium, Mohali",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,189,163,Chennai Super Kings,26.0,0,Player_42,Umpire_13
+M0639,2018,2018-03-23,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,211,168,Mumbai Indians,43.0,0,Player_37,Umpire_4
+M0640,2022,2022-05-25,"PCA Stadium, Mohali",Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,168,153,Sunrisers Hyderabad,15.0,0,Player_26,Umpire_5
+M0641,2014,2014-03-10,"Eden Gardens, Kolkata",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,167,156,Chennai Super Kings,11.0,0,Player_11,Umpire_18
+M0642,2010,2010-03-17,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,179,181,Royal Challengers Bangalore,0.0,3,Player_54,Umpire_9
+M0643,2021,2021-03-05,"Feroz Shah Kotla, Delhi",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,149,130,Mumbai Indians,19.0,0,Player_48,Umpire_14
+M0644,2014,2014-04-19,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,128,171,Rajasthan Royals,0.0,3,Player_24,Umpire_7
+M0645,2020,2020-04-18,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,142,112,Rajasthan Royals,30.0,0,Player_51,Umpire_20
+M0646,2018,2018-04-19,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,172,214,Chennai Super Kings,0.0,4,Player_49,Umpire_17
+M0647,2021,2021-05-04,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,164,178,Sunrisers Hyderabad,0.0,2,Player_74,Umpire_11
+M0648,2011,2011-04-26,"Eden Gardens, Kolkata",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,166,157,Kolkata Knight Riders,9.0,0,Player_29,Umpire_11
+M0649,2020,2020-03-16,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,183,153,Mumbai Indians,30.0,0,Player_3,Umpire_9
+M0650,2014,2014-05-02,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,170,167,Sunrisers Hyderabad,3.0,0,Player_3,Umpire_15
+M0651,2020,2020-05-02,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,151,181,Kolkata Knight Riders,0.0,1,Player_72,Umpire_9
+M0652,2017,2017-05-26,,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,,161,143,Royal Challengers Bangalore,,0,,Umpire_8
+M0653,2022,2022-05-02,"Wankhede Stadium, Mumbai",Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,175,140,Delhi Capitals,35.0,0,Player_30,Umpire_11
+M0654,2012,2012-04-12,"Wankhede Stadium, Mumbai",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,165,159,Rajasthan Royals,6.0,0,Player_12,Umpire_11
+M0655,2013,2013-03-03,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,186,170,Sunrisers Hyderabad,16.0,0,Player_60,Umpire_7
+M0656,2019,2019-04-08,"DY Patil Stadium, Mumbai",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,164,177,Rajasthan Royals,0.0,6,Player_26,Umpire_15
+M0657,2019,2019-04-17,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,192,172,Kolkata Knight Riders,20.0,0,Player_34,Umpire_20
+M0658,2018,2018-03-26,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,165,131,Chennai Super Kings,34.0,0,Player_22,Umpire_11
+M0659,2014,2014-05-16,"Brabourne Stadium, Mumbai",Delhi Capitals,Punjab Kings,Punjab Kings,field,143,153,Punjab Kings,0.0,3,Player_7,Umpire_1
+M0660,2022,2022-05-28,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,152,155,Sunrisers Hyderabad,0.0,8,Player_52,Umpire_5
+M0661,2014,2014-03-22,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,166,171,Kolkata Knight Riders,0.0,5,Player_80,Umpire_1
+M0662,2016,2016-03-23,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,163,170,Sunrisers Hyderabad,0.0,6,Player_55,Umpire_20
+M0663,2011,2011-04-03,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,166,116,Delhi Capitals,50.0,0,Player_77,Umpire_16
+M0664,2015,2015-04-06,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,146,156,Kolkata Knight Riders,0.0,3,Player_34,Umpire_1
+M0665,2013,2013-03-08,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,140,173,Punjab Kings,0.0,4,Player_20,Umpire_1
+M0666,2019,2019-03-04,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,195,186,Kolkata Knight Riders,9.0,0,Player_12,Umpire_6
+M0667,2019,2019-05-02,"PCA Stadium, Mohali",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,160,192,Rajasthan Royals,0.0,9,Player_48,Umpire_14
+M0668,2015,2015-05-28,"Brabourne Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,167,152,Punjab Kings,15.0,0,Player_22,Umpire_18
+M0669,2022,2022-05-05,"Eden Gardens, Kolkata",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,152,153,Kolkata Knight Riders,0.0,1,Player_73,Umpire_16
+M0670,2017,2017-04-28,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,157,163,Delhi Capitals,0.0,6,Player_16,Umpire_13
+M0671,2021,2021-03-01,,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,168,160,Royal Challengers Bangalore,,0,,Umpire_18
+M0672,2011,2011-04-06,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,173,186,Punjab Kings,0.0,6,Player_68,Umpire_3
+M0673,2017,2017-04-14,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,183,127,Delhi Capitals,56.0,0,Player_56,Umpire_3
+M0674,2015,2015-03-19,"Sawai Mansingh Stadium, Jaipur",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,113,180,Punjab Kings,0.0,3,Player_59,Umpire_18
+M0675,2011,2011-05-14,"Feroz Shah Kotla, Delhi",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,137,155,Delhi Capitals,0.0,6,Player_64,Umpire_1
+M0676,2022,2022-03-06,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,141,120,Sunrisers Hyderabad,21.0,0,Player_16,Umpire_15
+M0677,2020,2020-04-09,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,175,176,Kolkata Knight Riders,0.0,8,Player_29,Umpire_4
+M0678,2021,2021-04-16,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,153,102,Mumbai Indians,51.0,0,Player_27,Umpire_12
+M0679,2014,2014-05-26,"Sawai Mansingh Stadium, Jaipur",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,154,168,Kolkata Knight Riders,0.0,9,Player_25,Umpire_13
+M0680,2016,2016-05-20,"Wankhede Stadium, Mumbai",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,135,164,Royal Challengers Bangalore,0.0,3,Player_35,Umpire_20
+M0681,2020,2020-04-12,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,164,172,Delhi Capitals,0.0,9,,Umpire_12
+M0682,2017,2017-04-20,"DY Patil Stadium, Mumbai",Rajasthan Royals,Punjab Kings,Punjab Kings,field,167,138,Rajasthan Royals,29.0,0,Player_64,Umpire_13
+M0683,2012,2012-05-19,"Eden Gardens, Kolkata",Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,188,156,Delhi Capitals,32.0,0,Player_49,Umpire_6
+M0684,2011,2011-04-11,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,164,139,Sunrisers Hyderabad,25.0,0,Player_17,Umpire_1
+M0685,2019,2019-04-25,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,156,140,Delhi Capitals,16.0,0,Player_56,Umpire_4
+M0686,2018,2018-03-28,,Rajasthan Royals,Punjab Kings,Punjab Kings,,161,197,Punjab Kings,,5,,Umpire_15
+M0687,2020,2020-05-24,"Feroz Shah Kotla, Delhi",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,137,124,Mumbai Indians,13.0,0,Player_77,Umpire_12
+M0688,2016,2016-04-18,"Eden Gardens, Kolkata",Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,194,155,Chennai Super Kings,39.0,0,Player_28,Umpire_7
+M0689,2018,2018-05-05,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Punjab Kings,Mumbai Indians,bat,151,182,Punjab Kings,0.0,2,Player_37,Umpire_15
+M0690,2014,2014-04-15,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,152,200,Rajasthan Royals,0.0,1,Player_25,Umpire_1
+M0691,2012,2012-04-28,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,178,149,Royal Challengers Bangalore,29.0,0,Player_54,Umpire_8
+M0692,2017,2017-03-23,"PCA Stadium, Mohali",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,208,146,Rajasthan Royals,62.0,0,Player_24,Umpire_1
+M0693,2017,2017-05-18,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,179,166,Royal Challengers Bangalore,13.0,0,Player_53,Umpire_9
+M0694,2018,2018-04-10,"PCA Stadium, Mohali",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,191,194,Royal Challengers Bangalore,0.0,7,Player_19,Umpire_12
+M0695,2012,2012-05-27,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,165,143,Rajasthan Royals,22.0,0,Player_4,Umpire_7
+M0696,2017,2017-04-25,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,174,145,Royal Challengers Bangalore,29.0,0,Player_38,Umpire_3
+M0697,2022,2022-05-08,"Wankhede Stadium, Mumbai",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,205,163,Punjab Kings,42.0,0,Player_34,Umpire_20
+M0698,2013,2013-04-13,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Delhi Capitals,Delhi Capitals,field,157,164,Delhi Capitals,0.0,8,Player_31,Umpire_10
+M0699,2016,2016-04-21,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,138,138,Chennai Super Kings,0.0,3,Player_80,Umpire_8
+M0700,2022,2022-05-18,"Brabourne Stadium, Mumbai",Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,189,145,Kolkata Knight Riders,44.0,0,Player_58,Umpire_8
+M0701,2011,2011-03-21,"Feroz Shah Kotla, Delhi",Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,144,171,Kolkata Knight Riders,0.0,8,Player_32,Umpire_16
+M0702,2014,2014-03-05,"PCA Stadium, Mohali",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,188,175,Punjab Kings,13.0,0,Player_48,Umpire_12
+M0703,2012,2012-03-23,"Wankhede Stadium, Mumbai",Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,184,143,Mumbai Indians,41.0,0,Player_75,Umpire_2
+M0704,2013,2013-04-07,"Wankhede Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Punjab Kings,bat,136,193,Rajasthan Royals,0.0,6,Player_59,Umpire_9
+M0705,2022,2022-04-23,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,158,154,Rajasthan Royals,4.0,0,Player_11,Umpire_16
+M0706,2022,2022-04-03,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,191,172,Mumbai Indians,19.0,0,Player_2,Umpire_20
+M0707,2014,2014-03-25,"Feroz Shah Kotla, Delhi",Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,174,207,Chennai Super Kings,0.0,3,Player_61,Umpire_7
+M0708,2013,2013-05-25,"PCA Stadium, Mohali",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,152,180,Punjab Kings,0.0,1,Player_18,Umpire_1
+M0709,2017,2017-04-11,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,166,165,Chennai Super Kings,1.0,0,Player_42,Umpire_7
+M0710,2021,2021-05-10,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,343,171,Royal Challengers Bangalore,24.0,0,Player_51,Umpire_13
+M0711,2020,2020-03-21,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,175,183,Royal Challengers Bangalore,,9,,Umpire_4
+M0712,2012,2012-04-26,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,157,141,Sunrisers Hyderabad,16.0,0,,Umpire_9
+M0713,2019,2019-03-12,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,144,116,Kolkata Knight Riders,28.0,0,Player_55,Umpire_19
+M0714,2017,2017-04-25,"Eden Gardens, Kolkata",Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,206,135,Chennai Super Kings,71.0,0,Player_77,Umpire_17
+M0715,2020,2020-03-05,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Punjab Kings,Mumbai Indians,field,160,153,Mumbai Indians,7.0,0,Player_33,Umpire_16
+M0716,2018,2018-04-24,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,171,177,Chennai Super Kings,0.0,9,Player_10,Umpire_6
+M0717,2015,2015-03-16,"Rajiv Gandhi Stadium, Hyderabad",Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,182,147,Kolkata Knight Riders,35.0,0,Player_13,Umpire_18
+M0718,2018,2018-03-18,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,161,166,Delhi Capitals,0.0,6,Player_72,Umpire_7
+M0719,2014,2014-03-15,"PCA Stadium, Mohali",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,160,195,Royal Challengers Bangalore,0.0,5,Player_8,Umpire_19
+M0720,2018,2018-05-17,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,174,176,Sunrisers Hyderabad,0.0,8,Player_7,Umpire_20
+M0721,2010,2010-03-11,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,178,185,Rajasthan Royals,0.0,5,Player_43,Umpire_19
+M0722,2016,2016-04-25,"DY Patil Stadium, Mumbai",Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,168,131,Chennai Super Kings,37.0,0,Player_31,Umpire_6
+M0723,2015,2015-03-04,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,172,145,Royal Challengers Bangalore,27.0,0,Player_61,Umpire_3
+M0724,2012,2012-04-07,"Eden Gardens, Kolkata",Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,154,172,Mumbai Indians,0.0,3,Player_46,Umpire_19
+M0725,2020,2020-05-20,"Brabourne Stadium, Mumbai",Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,189,160,Chennai Super Kings,29.0,0,Player_78,Umpire_5
+M0726,2013,2013-03-21,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,171,197,Mumbai Indians,0.0,8,Player_77,Umpire_3
+M0727,2017,2017-05-14,"MA Chidambaram Stadium, Chennai",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,169,217,Sunrisers Hyderabad,0.0,6,Player_6,Umpire_5
+M0728,2019,2019-05-03,"Wankhede Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,176,121,Rajasthan Royals,55.0,0,Player_1,Umpire_9
+M0729,2018,2018-03-18,"Feroz Shah Kotla, Delhi",Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,180,168,Delhi Capitals,12.0,0,Player_33,Umpire_19
+M0730,2018,2018-03-18,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,190,174,Sunrisers Hyderabad,16.0,0,Player_65,Umpire_8
+M0731,2022,2022-05-22,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,162,133,Sunrisers Hyderabad,29.0,0,Player_80,Umpire_17
+M0732,2022,2022-05-11,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,160,141,Sunrisers Hyderabad,19.0,0,Player_49,Umpire_9
+M0733,2017,2017-05-11,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,153,172,Delhi Capitals,0.0,2,Player_39,Umpire_7
+M0734,2021,2021-05-18,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,198,168,Rajasthan Royals,,0,,Umpire_1
+M0735,2021,2021-04-15,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,141,169,Punjab Kings,0.0,8,Player_48,Umpire_18
+M0736,2014,2014-04-01,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,188,146,Sunrisers Hyderabad,42.0,0,Player_17,Umpire_20
+M0737,2015,2015-05-27,,Delhi Capitals,Chennai Super Kings,Delhi Capitals,,162,160,Delhi Capitals,,0,,Umpire_9
+M0738,2018,2018-04-12,"DY Patil Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,149,174,Punjab Kings,0.0,1,Player_6,Umpire_18
+M0739,2015,2015-04-03,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,162,169,Chennai Super Kings,0.0,3,Player_75,Umpire_15
+M0740,2021,2021-04-06,"Feroz Shah Kotla, Delhi",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,147,150,Delhi Capitals,0.0,9,Player_23,Umpire_1
+M0741,2011,2011-05-13,"Brabourne Stadium, Mumbai",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,179,151,Punjab Kings,28.0,0,Player_34,Umpire_14
+M0742,2022,2022-04-14,"Wankhede Stadium, Mumbai",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,199,151,Chennai Super Kings,48.0,0,Player_22,Umpire_2
+M0743,2021,2021-05-13,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,169,180,Sunrisers Hyderabad,0.0,2,Player_65,Umpire_11
+M0744,2010,2010-03-11,"DY Patil Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,136,121,Mumbai Indians,15.0,0,Player_64,Umpire_14
+M0745,2020,2020-05-19,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,134,187,Chennai Super Kings,0.0,5,Player_44,Umpire_14
+M0746,2014,2014-04-03,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Punjab Kings,Punjab Kings,bat,153,216,Punjab Kings,0.0,1,Player_60,Umpire_9
+M0747,2018,2018-04-17,"Wankhede Stadium, Mumbai",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,153,164,Delhi Capitals,0.0,7,Player_17,Umpire_4
+M0748,2022,2022-03-16,"Eden Gardens, Kolkata",Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,195,204,Punjab Kings,0.0,4,Player_12,Umpire_17
+M0749,2013,2013-04-25,,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,,206,186,Sunrisers Hyderabad,,0,,Umpire_15
+M0750,2011,2011-04-12,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,185,173,Sunrisers Hyderabad,12.0,0,Player_68,Umpire_16
+M0751,2015,2015-03-12,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,180,147,Rajasthan Royals,33.0,0,Player_56,Umpire_12
+M0752,2017,2017-03-07,"Eden Gardens, Kolkata",Punjab Kings,Delhi Capitals,Punjab Kings,field,148,159,Delhi Capitals,0.0,8,Player_19,Umpire_17
+M0753,2011,2011-05-05,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,161,150,Rajasthan Royals,11.0,0,Player_34,Umpire_2
+M0754,2021,2021-04-01,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,178,181,Mumbai Indians,0.0,6,Player_15,Umpire_8
+M0755,2013,2013-04-18,"DY Patil Stadium, Mumbai",Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,166,192,Chennai Super Kings,0.0,2,Player_41,Umpire_2
+M0756,2021,2021-05-17,"Eden Gardens, Kolkata",Punjab Kings,Delhi Capitals,Punjab Kings,bat,142,155,Delhi Capitals,0.0,6,Player_6,Umpire_9
+M0757,2010,2010-05-20,"Eden Gardens, Kolkata",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,150,118,Mumbai Indians,32.0,0,Player_17,Umpire_14
+M0758,2020,2020-05-09,"PCA Stadium, Mohali",Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,163,157,Delhi Capitals,6.0,0,Player_64,Umpire_18
+M0759,2010,2010-05-13,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,195,173,Rajasthan Royals,22.0,0,Player_36,Umpire_15
+M0760,2021,2021-04-28,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,144,200,Punjab Kings,0.0,1,Player_47,Umpire_11
+M0761,2018,2018-05-01,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Punjab Kings,Punjab Kings,field,189,172,Chennai Super Kings,17.0,0,Player_56,Umpire_1
+M0762,2014,2014-05-06,"DY Patil Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,160,138,Mumbai Indians,22.0,0,Player_37,Umpire_13
+M0763,2015,2015-05-09,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,157,183,Royal Challengers Bangalore,0.0,4,Player_34,Umpire_7
+M0764,2016,2016-04-08,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,202,193,Mumbai Indians,9.0,0,Player_79,Umpire_11
+M0765,2020,2020-04-17,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,155,135,Royal Challengers Bangalore,20.0,0,Player_34,Umpire_3
+M0766,2019,2019-04-20,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,167,121,Kolkata Knight Riders,46.0,0,Player_67,Umpire_19
+M0767,2012,2012-05-18,"DY Patil Stadium, Mumbai",Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,171,156,Rajasthan Royals,15.0,0,Player_41,Umpire_1
+M0768,2014,2014-03-21,"Eden Gardens, Kolkata",Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,155,124,Kolkata Knight Riders,31.0,0,Player_56,Umpire_8
+M0769,2018,2018-03-24,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,175,148,Royal Challengers Bangalore,27.0,0,Player_22,Umpire_14
+M0770,2016,2016-05-27,"Sawai Mansingh Stadium, Jaipur",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,141,96,Mumbai Indians,45.0,0,Player_41,Umpire_3
+M0771,2011,2011-05-20,"Feroz Shah Kotla, Delhi",Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,164,198,Chennai Super Kings,0.0,9,Player_63,Umpire_8
+M0772,2019,2019-03-22,"Brabourne Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,field,198,149,Delhi Capitals,49.0,0,Player_20,Umpire_7
+M0773,2021,2021-05-16,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,152,170,Royal Challengers Bangalore,0.0,4,Player_72,Umpire_6
+M0774,2017,2017-03-08,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,145,166,Chennai Super Kings,0.0,5,Player_57,Umpire_11
+M0775,2014,2014-05-07,"Wankhede Stadium, Mumbai",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,180,186,Kolkata Knight Riders,0.0,4,Player_7,Umpire_10
+M0776,2017,2017-04-08,"Eden Gardens, Kolkata",Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,162,155,Kolkata Knight Riders,7.0,0,Player_25,Umpire_3
+M0777,2019,2019-04-20,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,147,141,Sunrisers Hyderabad,6.0,0,Player_20,Umpire_4
+M0778,2017,2017-03-08,"MA Chidambaram Stadium, Chennai",Mumbai Indians,Delhi Capitals,Delhi Capitals,field,160,168,Delhi Capitals,0.0,1,Player_7,Umpire_1
+M0779,2018,2018-05-02,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,183,142,Sunrisers Hyderabad,41.0,0,Player_30,Umpire_16
+M0780,2016,2016-04-15,"PCA Stadium, Mohali",Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,194,154,Kolkata Knight Riders,40.0,0,Player_24,Umpire_14
+M0781,2019,2019-03-15,,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,,164,143,Royal Challengers Bangalore,,0,,Umpire_1
+M0782,2011,2011-05-18,"DY Patil Stadium, Mumbai",Punjab Kings,Mumbai Indians,Punjab Kings,field,116,179,Mumbai Indians,0.0,2,Player_61,Umpire_19
+M0783,2015,2015-04-19,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,179,153,Royal Challengers Bangalore,26.0,0,Player_34,Umpire_11
+M0784,2014,2014-05-26,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,166,171,Punjab Kings,0.0,9,Player_21,Umpire_9
+M0785,2011,2011-05-12,"MA Chidambaram Stadium, Chennai",Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,133,148,Rajasthan Royals,0.0,8,Player_60,Umpire_8
+M0786,2021,2021-04-02,"Rajiv Gandhi Stadium, Hyderabad",Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,180,132,Chennai Super Kings,48.0,0,Player_56,Umpire_4
+M0787,2020,2020-03-06,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,170,130,Royal Challengers Bangalore,40.0,0,Player_15,Umpire_16
+M0788,2014,2014-03-04,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,174,159,Mumbai Indians,15.0,0,Player_64,Umpire_8
+M0789,2019,2019-04-28,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,132,185,Chennai Super Kings,0.0,2,Player_6,Umpire_11
+M0790,2019,2019-05-22,"Wankhede Stadium, Mumbai",Punjab Kings,Delhi Capitals,Delhi Capitals,bat,150,142,Punjab Kings,8.0,0,Player_57,Umpire_2
+M0791,2017,2017-03-08,"Rajiv Gandhi Stadium, Hyderabad",Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,169,185,Kolkata Knight Riders,0.0,9,Player_46,Umpire_11
+M0792,2013,2013-03-21,"DY Patil Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,144,161,Punjab Kings,0.0,7,Player_72,Umpire_17
+M0793,2010,2010-03-02,"Eden Gardens, Kolkata",Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,173,175,Mumbai Indians,0.0,4,Player_63,Umpire_8
+M0794,2012,2012-05-23,"Eden Gardens, Kolkata",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,168,151,Chennai Super Kings,17.0,0,Player_59,Umpire_3
+M0795,2015,2015-04-11,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,148,161,Kolkata Knight Riders,0.0,8,Player_64,Umpire_20
+M0796,2022,2022-03-10,"MA Chidambaram Stadium, Chennai",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,143,95,Rajasthan Royals,48.0,0,Player_15,Umpire_20
+M0797,2021,2021-04-17,"MA Chidambaram Stadium, Chennai",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,173,179,Chennai Super Kings,0.0,6,,Umpire_15
+M0798,2019,2019-05-21,"Feroz Shah Kotla, Delhi",Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,117,137,Rajasthan Royals,0.0,9,Player_16,Umpire_4
+M0799,2022,2022-04-09,"Brabourne Stadium, Mumbai",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,177,205,Kolkata Knight Riders,,1,,Umpire_15
+M0800,2019,2019-05-16,"Brabourne Stadium, Mumbai",Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,165,143,Rajasthan Royals,22.0,0,Player_12,Umpire_19
+M0801,2019,2019-03-01,"Eden Gardens, Kolkata",Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,161,190,Sunrisers Hyderabad,0.0,6,Player_27,Umpire_4
+M0802,2020,2020-03-26,,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,,152,142,Chennai Super Kings,,0,,Umpire_3
+M0803,2015,2015-05-07,"Wankhede Stadium, Mumbai",Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,155,139,Sunrisers Hyderabad,16.0,0,Player_24,Umpire_2
+M0804,2021,2021-03-10,"Feroz Shah Kotla, Delhi",Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,167,195,Rajasthan Royals,0.0,7,Player_22,Umpire_2
+M0805,2015,2015-04-11,"DY Patil Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,171,154,Delhi Capitals,17.0,0,Player_66,Umpire_13
+M0806,2019,2019-03-11,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,159,125,Sunrisers Hyderabad,34.0,0,Player_35,Umpire_11
+M0807,2017,2017-04-05,"PCA Stadium, Mohali",Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,182,158,Rajasthan Royals,24.0,0,Player_73,Umpire_3
+M0808,2015,2015-04-24,"DY Patil Stadium, Mumbai",Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,161,230,Sunrisers Hyderabad,0.0,3,Player_75,Umpire_5
+M0809,2014,2014-03-07,"DY Patil Stadium, Mumbai",Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,170,143,Mumbai Indians,27.0,0,Player_28,Umpire_2
+M0810,2011,2011-03-11,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,156,185,Sunrisers Hyderabad,0.0,7,Player_75,Umpire_15
+M0811,2012,2012-03-28,"DY Patil Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,167,128,Sunrisers Hyderabad,39.0,0,Player_1,Umpire_2
+M0812,2021,2021-03-16,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,183,145,Delhi Capitals,38.0,0,Player_68,Umpire_10
+M0813,2014,2014-03-04,"PCA Stadium, Mohali",Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,202,183,Kolkata Knight Riders,19.0,0,Player_74,Umpire_20
+M0814,2022,2022-04-17,"Wankhede Stadium, Mumbai",Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,156,188,Sunrisers Hyderabad,0.0,6,Player_24,Umpire_14
+M0815,2018,2018-04-24,"PCA Stadium, Mohali",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,166,178,Sunrisers Hyderabad,0.0,7,Player_54,Umpire_3
+M0816,2012,2012-05-22,"Sawai Mansingh Stadium, Jaipur",Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,174,141,Delhi Capitals,33.0,0,Player_10,Umpire_4
+M0817,2017,2017-05-04,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,152,182,Chennai Super Kings,0.0,6,Player_32,Umpire_2
+M0818,2020,2020-03-04,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,158,151,Mumbai Indians,7.0,0,Player_64,Umpire_18
+M0819,2022,2022-03-11,"Brabourne Stadium, Mumbai",Delhi Capitals,Mumbai Indians,Mumbai Indians,field,145,169,Mumbai Indians,0.0,1,Player_13,Umpire_2
+M0820,2014,2014-05-04,"Chinnaswamy Stadium, Bangalore",Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,206,136,Kolkata Knight Riders,70.0,0,Player_43,Umpire_10
+M0821,2014,2014-05-18,"Eden Gardens, Kolkata",Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,165,191,Chennai Super Kings,0.0,5,Player_4,Umpire_13
+M0822,2015,2015-05-26,"DY Patil Stadium, Mumbai",Chennai Super Kings,Punjab Kings,Punjab Kings,bat,163,169,Punjab Kings,0.0,6,,Umpire_13
+M0823,2012,2012-04-18,"Feroz Shah Kotla, Delhi",Delhi Capitals,Punjab Kings,Delhi Capitals,bat,143,169,Punjab Kings,0.0,6,Player_16,Umpire_4
+M0824,2010,2010-03-04,"Eden Gardens, Kolkata",Punjab Kings,Mumbai Indians,Mumbai Indians,field,161,181,Mumbai Indians,0.0,5,Player_51,Umpire_20
+M0825,2016,2016-05-19,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,188,216,Mumbai Indians,0.0,8,Player_48,Umpire_14
+M0826,2014,2014-05-25,"Sawai Mansingh Stadium, Jaipur",Punjab Kings,Delhi Capitals,Delhi Capitals,field,176,167,Punjab Kings,9.0,0,Player_76,Umpire_8
+M0827,2019,2019-05-15,"PCA Stadium, Mohali",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,168,152,Chennai Super Kings,16.0,0,Player_14,Umpire_20
+M0828,2020,2020-03-05,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,171,153,Chennai Super Kings,18.0,0,Player_42,Umpire_20
+M0829,2012,2012-04-15,"Rajiv Gandhi Stadium, Hyderabad",Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,168,188,Royal Challengers Bangalore,0.0,9,Player_20,Umpire_1
+M0830,2017,2017-04-28,"MA Chidambaram Stadium, Chennai",Punjab Kings,Mumbai Indians,Punjab Kings,bat,144,185,Mumbai Indians,0.0,2,Player_4,Umpire_15
+M0831,2019,2019-04-27,"Sawai Mansingh Stadium, Jaipur",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,191,157,Royal Challengers Bangalore,34.0,0,Player_11,Umpire_13
+M0832,2020,2020-05-15,"DY Patil Stadium, Mumbai",Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,122,146,Royal Challengers Bangalore,0.0,4,Player_59,Umpire_15
+M0833,2013,2013-04-13,"Rajiv Gandhi Stadium, Hyderabad",Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,190,159,Sunrisers Hyderabad,31.0,0,Player_62,Umpire_14
+M0834,2021,2021-04-19,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,145,148,Royal Challengers Bangalore,0.0,8,Player_59,Umpire_20
+M0835,2012,2012-05-19,"Feroz Shah Kotla, Delhi",Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,181,172,Rajasthan Royals,9.0,0,Player_35,Umpire_20
+M0836,2019,2019-03-27,,Punjab Kings,Mumbai Indians,Mumbai Indians,,160,151,Punjab Kings,,0,,Umpire_4
+M0837,2016,2016-05-27,"Chinnaswamy Stadium, Bangalore",Punjab Kings,Chennai Super Kings,Punjab Kings,field,157,139,Punjab Kings,18.0,0,Player_1,Umpire_11
+M0838,2020,2020-03-19,"PCA Stadium, Mohali",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,197,152,Sunrisers Hyderabad,45.0,0,Player_43,Umpire_1
+M0839,2020,2020-04-13,"Eden Gardens, Kolkata",Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,189,193,Sunrisers Hyderabad,0.0,7,Player_6,Umpire_15
+M0840,2020,2020-05-10,"Feroz Shah Kotla, Delhi",Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,184,150,Punjab Kings,34.0,0,Player_80,Umpire_17
+M0841,2011,2011-05-13,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,173,159,Sunrisers Hyderabad,14.0,0,Player_58,Umpire_11
+M0842,2010,2010-03-01,"Chinnaswamy Stadium, Bangalore",Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,146,167,Sunrisers Hyderabad,0.0,8,Player_42,Umpire_19
+M0843,2010,2010-05-13,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,141,186,Mumbai Indians,0.0,5,Player_73,Umpire_7
+M0844,2016,2016-03-22,"Rajiv Gandhi Stadium, Hyderabad",Rajasthan Royals,Punjab Kings,Punjab Kings,bat,155,164,Punjab Kings,0.0,3,Player_17,Umpire_4
+M0845,2013,2013-04-27,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,170,154,Royal Challengers Bangalore,16.0,0,Player_28,Umpire_4
+M0846,2020,2020-03-21,"Chinnaswamy Stadium, Bangalore",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,176,149,Sunrisers Hyderabad,27.0,0,Player_7,Umpire_1
+M0847,2020,2020-03-03,"PCA Stadium, Mohali",Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,182,130,Mumbai Indians,52.0,0,Player_37,Umpire_20
+M0848,2017,2017-04-17,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,167,202,Rajasthan Royals,0.0,7,Player_42,Umpire_3
+M0849,2016,2016-04-20,"PCA Stadium, Mohali",Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,144,145,Delhi Capitals,0.0,7,Player_8,Umpire_19
+M0850,2021,2021-04-14,"PCA Stadium, Mohali",Mumbai Indians,Delhi Capitals,Mumbai Indians,field,175,163,Mumbai Indians,12.0,0,Player_10,Umpire_7
+M0851,2019,2019-03-19,"Wankhede Stadium, Mumbai",Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,172,170,Rajasthan Royals,2.0,0,Player_71,Umpire_19
+M0852,2012,2012-03-17,"MA Chidambaram Stadium, Chennai",Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,177,184,Rajasthan Royals,0.0,3,Player_78,Umpire_5
+M0853,2020,2020-05-26,"PCA Stadium, Mohali",Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,173,154,Chennai Super Kings,19.0,0,Player_49,Umpire_17
+M0854,2015,2015-05-16,"Wankhede Stadium, Mumbai",Delhi Capitals,Punjab Kings,Delhi Capitals,field,178,201,Punjab Kings,0.0,2,Player_12,Umpire_9
+M0855,2022,2022-03-23,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,162,138,Rajasthan Royals,24.0,0,Player_52,Umpire_12
+M0856,2014,2014-05-06,,Delhi Capitals,Rajasthan Royals,Delhi Capitals,,187,157,Delhi Capitals,,0,,Umpire_14
+M0857,2022,2022-03-05,"Chinnaswamy Stadium, Bangalore",Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,121,178,Rajasthan Royals,0.0,3,Player_23,Umpire_16
+M0858,2014,2014-04-28,"Chinnaswamy Stadium, Bangalore",Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,154,158,Sunrisers Hyderabad,0.0,4,Player_31,Umpire_20
+M0859,2019,2019-05-05,,Delhi Capitals,Mumbai Indians,Delhi Capitals,,171,164,Delhi Capitals,,0,,Umpire_15
+M0860,2014,2014-05-28,"Eden Gardens, Kolkata",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,179,150,Punjab Kings,29.0,0,Player_12,Umpire_6
+M0861,2012,2012-04-25,,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,,175,154,Mumbai Indians,,0,,Umpire_8
+M0862,2021,2021-05-27,"PCA Stadium, Mohali",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,179,173,Sunrisers Hyderabad,6.0,0,Player_27,Umpire_5
+M0863,2022,2022-04-13,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,146,183,Mumbai Indians,0.0,5,Player_21,Umpire_2
+M0864,2021,2021-05-13,"PCA Stadium, Mohali",Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,154,177,Royal Challengers Bangalore,0.0,8,Player_50,Umpire_2
+M0865,2018,2018-04-13,"Eden Gardens, Kolkata",Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,172,200,Royal Challengers Bangalore,0.0,9,Player_52,Umpire_5
+M0866,2011,2011-04-20,"Wankhede Stadium, Mumbai",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,160,152,Rajasthan Royals,8.0,0,Player_37,Umpire_10
+M0867,2014,2014-05-13,"Chinnaswamy Stadium, Bangalore",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,bat,164,153,Delhi Capitals,11.0,0,Player_20,Umpire_19
+M0868,2021,2021-05-23,,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,,180,124,Punjab Kings,,0,,Umpire_14
+M0869,2010,2010-03-14,"DY Patil Stadium, Mumbai",Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,143,136,Royal Challengers Bangalore,7.0,0,Player_39,Umpire_17
+M0870,2020,2020-05-10,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,184,197,Delhi Capitals,0.0,6,Player_63,Umpire_12
+M0871,2010,2010-05-22,"Wankhede Stadium, Mumbai",Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,162,156,Delhi Capitals,6.0,0,Player_56,Umpire_10
+M0872,2021,2021-05-05,"MA Chidambaram Stadium, Chennai",Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,166,185,Delhi Capitals,0.0,2,,Umpire_19
+M0873,2022,2022-05-06,"Brabourne Stadium, Mumbai",Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,280,165,Rajasthan Royals,0.0,7,Player_78,Umpire_18
+M0874,2020,2020-04-25,"PCA Stadium, Mohali",Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,184,171,Delhi Capitals,13.0,0,Player_17,Umpire_5
+M0875,2014,2014-04-25,,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,,168,182,Rajasthan Royals,,2,,Umpire_5
+M0876,2015,2015-04-06,"Rajiv Gandhi Stadium, Hyderabad",Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,110,174,Kolkata Knight Riders,0.0,1,Player_13,Umpire_16
+M0877,2013,2013-04-04,"PCA Stadium, Mohali",Punjab Kings,Mumbai Indians,Mumbai Indians,bat,151,119,Punjab Kings,32.0,0,Player_48,Umpire_10
+M0878,2013,2013-05-09,"Rajiv Gandhi Stadium, Hyderabad",Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,175,190,Delhi Capitals,0.0,7,Player_66,Umpire_20
+M0879,2011,2011-03-16,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,162,180,Mumbai Indians,0.0,5,Player_26,Umpire_11
+M0880,2010,2010-05-11,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,197,188,Royal Challengers Bangalore,9.0,0,Player_63,Umpire_10
+M0881,2018,2018-04-28,,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,,197,176,Sunrisers Hyderabad,,0,,Umpire_12
+M0882,2010,2010-04-04,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,166,124,Chennai Super Kings,42.0,0,Player_50,Umpire_1
+M0883,2016,2016-05-03,"Chinnaswamy Stadium, Bangalore",Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,160,141,Rajasthan Royals,19.0,0,Player_61,Umpire_17
+M0884,2011,2011-04-21,"Sawai Mansingh Stadium, Jaipur",Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,208,156,Rajasthan Royals,52.0,0,Player_35,Umpire_19
+M0885,2010,2010-04-23,"DY Patil Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,167,172,Chennai Super Kings,0.0,7,Player_73,Umpire_5
+M0886,2017,2017-04-24,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,field,165,197,Mumbai Indians,0.0,3,Player_77,Umpire_2
+M0887,2013,2013-05-08,"Wankhede Stadium, Mumbai",Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,field,152,164,Chennai Super Kings,,9,,Umpire_8
+M0888,2022,2022-04-01,"MA Chidambaram Stadium, Chennai",Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,150,130,Punjab Kings,20.0,0,Player_12,Umpire_17
+M0889,2015,2015-03-26,"Wankhede Stadium, Mumbai",Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,152,159,Royal Challengers Bangalore,0.0,8,Player_55,Umpire_18
+M0890,2012,2012-03-24,"DY Patil Stadium, Mumbai",Punjab Kings,Rajasthan Royals,Punjab Kings,field,156,144,Punjab Kings,12.0,0,Player_48,Umpire_2
+M0891,2017,2017-05-05,"Wankhede Stadium, Mumbai",Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,136,158,Kolkata Knight Riders,0.0,3,Player_79,Umpire_14
+M0892,2014,2014-03-27,"Wankhede Stadium, Mumbai",Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,134,176,Chennai Super Kings,0.0,4,Player_24,Umpire_12
+M0893,2011,2011-05-08,"MA Chidambaram Stadium, Chennai",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,166,127,Chennai Super Kings,39.0,0,Player_56,Umpire_7
+M0894,2016,2016-05-22,"Feroz Shah Kotla, Delhi",Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,158,143,Chennai Super Kings,15.0,0,Player_55,Umpire_7
+M0895,2020,2020-03-25,"MA Chidambaram Stadium, Chennai",Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,171,189,Royal Challengers Bangalore,0.0,3,Player_12,Umpire_7
+M0896,2015,2015-03-25,"Eden Gardens, Kolkata",Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,127,162,Delhi Capitals,0.0,7,Player_6,Umpire_3
+M0897,2018,2018-05-02,"Sawai Mansingh Stadium, Jaipur",Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,161,174,Chennai Super Kings,0.0,5,Player_66,Umpire_11
+M0898,2016,2016-04-03,"Brabourne Stadium, Mumbai",Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,169,38,Royal Challengers Bangalore,26.0,0,Player_44,Umpire_7
+M0899,2011,2011-04-23,"Eden Gardens, Kolkata",Mumbai Indians,Punjab Kings,Punjab Kings,bat,158,142,Mumbai Indians,16.0,0,Player_60,Umpire_16
+M0900,2020,2020-04-08,"Eden Gardens, Kolkata",Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,186,160,Royal Challengers Bangalore,26.0,0,Player_29,Umpire_15
