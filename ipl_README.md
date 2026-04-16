@@ -253,8 +253,8 @@ ipl-eda/
 Quality Engineering Analyst → Data Analytics Transition
 Scaler Data Science & Business Analytics Program
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black)](https://github.com/your-username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/alkendra-singh-a45a65186/)
+
 
 ---
 
